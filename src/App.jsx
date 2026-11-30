@@ -170,6 +170,8 @@ export default function App() {
         <MuseumSheet
           museum={selected}
           photos={photos[selected.id]?.photos}
+          photoCategory={photos[selected.id]?.category}
+          photoExclude={photos[selected.id]?.exclude}
           achievedAt={achievements[selected.id]}
           inRoute={routeIds.includes(selected.id)}
           justStamped={stamping?.id === selected.id}

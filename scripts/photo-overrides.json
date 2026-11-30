@@ -8,6 +8,9 @@
     "files": [
       "File:Sukiennice 1.jpg",
       "File:Kraków Sukiennice 11.jpg"
+    ],
+    "exclude": [
+      "File:Jerzy Miller (8482624140).jpg"
     ]
   },
   "8": {
@@ -27,14 +30,16 @@
     "files": [
       "File:Kraków - Fabryka Emalia Oskara Schindlera 20240813-02.jpg",
       "File:Deutsch Emailwaren Fabrik.jpg"
-    ]
+    ],
+    "more": false
   },
   "25": {
     "qid": "Q9261755"
   },
   "28": {
     "qid": "Q326670",
-    "mainOnly": true
+    "mainOnly": true,
+    "more": false
   },
   "31": {
     "qid": "Q16580065"
@@ -54,6 +59,7 @@
   },
   "49": {
     "qid": "Q819729",
-    "mainOnly": true
+    "mainOnly": true,
+    "more": false
   }
 }

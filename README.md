@@ -30,7 +30,9 @@ To add or fix a museum, edit `src/data/museums.json`.
 
 Photos come from Wikimedia Commons and load live from Wikimedia's servers; only their links and
 credits are stored in `src/data/photos.json`. Regenerate with `node scripts/fetch-photos.mjs`
-(only fills missing museums; `--all` refetches everything). Pin a Wikidata item, specific files, or
+(only fills missing museums; `--all` refetches everything), then `node scripts/add-categories.mjs`.
+After the hand-picked photos, the app loads more live from the museum's Commons category as you swipe
+(disabled with `"more": false` in the overrides; specific files blocked with `"exclude"`). Pin a Wikidata item, specific files, or
 `mainOnly` for a museum in `scripts/photo-overrides.json`.
 
 ## Deployment

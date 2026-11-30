@@ -26,7 +26,8 @@
         "author": "Daniel.zolopa",
         "license": "CC BY-SA 3.0 pl"
       }
-    ]
+    ],
+    "category": "Wawel Castle"
   },
   "2": {
     "wikidata": "Q6944418",
@@ -52,7 +53,8 @@
         "author": "Chris Olszewski",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Muzeum Narodowe w Krakowie"
   },
   "4": {
     "wikidata": "Q7635861",
@@ -73,6 +75,10 @@
         "author": "Zala",
         "license": "CC BY-SA 4.0"
       }
+    ],
+    "category": "Sukiennice Museum",
+    "exclude": [
+      "File:Jerzy Miller (8482624140).jpg"
     ]
   },
   "5": {
@@ -102,7 +108,8 @@
         "author": "Igor123121",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "category": "Czartoryski Museum"
   },
   "7": {
     "wikidata": "Q1348017",
@@ -131,7 +138,8 @@
         "author": "Januszk57",
         "license": "CC BY-SA 3.0 pl"
       }
-    ]
+    ],
+    "category": "Bishop Ciolek Palace"
   },
   "8": {
     "wikidata": "Q11734204",
@@ -160,7 +168,8 @@
         "author": "Igor123121",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "category": "9 Szczepański Square in Kraków"
   },
   "9": {
     "wikidata": "Q998674",
@@ -189,7 +198,8 @@
         "author": "Rj1979",
         "license": "Public domain"
       }
-    ]
+    ],
+    "category": "Jan Matejko Museum in Kraków"
   },
   "10": {
     "wikidata": "Q1715072",
@@ -218,7 +228,8 @@
         "author": "Panek",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Józef Mehoffer Museum in Kraków"
   },
   "11": {
     "wikidata": "Q1321083",
@@ -239,7 +250,8 @@
         "author": "Rj1979",
         "license": "Public domain"
       }
-    ]
+    ],
+    "category": "Stanisław Wyspiański Museum in Kraków"
   },
   "12": {
     "wikidata": "Q1338606",
@@ -268,7 +280,8 @@
         "author": "Januszk57",
         "license": "CC BY-SA 3.0 pl"
       }
-    ]
+    ],
+    "category": "Emeryk Hutten-Czapski Palace in Kraków"
   },
   "13": {
     "wikidata": "Q11749876",
@@ -297,7 +310,8 @@
         "author": "Rj1979",
         "license": "Public domain"
       }
-    ]
+    ],
+    "category": "Krzysztofory Palace in Kraków"
   },
   "14": {
     "wikidata": "Q5420576",
@@ -326,7 +340,8 @@
         "author": "Jorge Láscar from Australia",
         "license": "CC BY 2.0"
       }
-    ]
+    ],
+    "category": "Rynek Underground permanent exhibition"
   },
   "15": {
     "wikidata": "Q1786361",
@@ -355,7 +370,8 @@
         "author": "Maksym Kozlenko",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Town Hall Tower in Kraków"
   },
   "16": {
     "wikidata": "Q807309",
@@ -384,7 +400,8 @@
         "author": "Necrothesp",
         "license": "CC BY-SA 3.0"
       }
-    ]
+    ],
+    "category": "Barbakan in Kraków"
   },
   "17": {
     "wikidata": "Q11734077",
@@ -413,7 +430,8 @@
         "author": "Igor123121",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "category": "Hipolitów House in Kraków"
   },
   "18": {
     "wikidata": "Q3502453",
@@ -442,7 +460,8 @@
         "author": "Daniel.zolopa",
         "license": "CC BY-SA 3.0 pl"
       }
-    ]
+    ],
+    "category": "Old Synagogue of Kazimierz, Kraków"
   },
   "19": {
     "wikidata": "Q286522",
@@ -492,7 +511,8 @@
         "author": "Piotr Drabik from Poland",
         "license": "CC BY 2.0"
       }
-    ]
+    ],
+    "category": "Pharmacy Pod Orłem"
   },
   "21": {
     "wikidata": "Q7227420",
@@ -547,7 +567,8 @@
         "author": "MSzybalski",
         "license": "CC BY-SA 3.0"
       }
-    ]
+    ],
+    "category": "Rydlówka"
   },
   "25": {
     "wikidata": "Q9261755",
@@ -576,7 +597,8 @@
         "author": "MSzybalski",
         "license": "CC BY-SA 3.0"
       }
-    ]
+    ],
+    "category": "Fort Łapianka"
   },
   "27": {
     "wikidata": "Q129179442",
@@ -631,7 +653,8 @@
         "author": "Igor123121",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "category": "Collegium Maius (Kraków)"
   },
   "31": {
     "wikidata": "Q16580065",
@@ -660,7 +683,8 @@
         "author": "Krzyycho",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Nature Museum in Kraków"
   },
   "32": {
     "wikidata": "Q6944411",
@@ -702,7 +726,8 @@
         "author": "Skelanard",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Archaeological Museum in Kraków"
   },
   "35": {
     "wikidata": "Q194616",
@@ -731,7 +756,8 @@
         "author": "Michał Bulsa",
         "license": "CC0"
       }
-    ]
+    ],
+    "category": "Ethnographic Museum in Kraków"
   },
   "36": {
     "wikidata": "Q6944406",
@@ -760,7 +786,8 @@
         "author": "Scotch Mist",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Muzeum Archidiecezjalne w Krakowie"
   },
   "37": {
     "wikidata": "Q11787222",
@@ -789,7 +816,8 @@
         "author": "Dwxn",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Museum of Contemporary Art in Kraków"
   },
   "38": {
     "wikidata": "Q11691646",
@@ -818,7 +846,8 @@
         "author": "Rc1959",
         "license": "CC0"
       }
-    ]
+    ],
+    "category": "Cricoteka"
   },
   "39": {
     "wikidata": "Q572206",
@@ -847,7 +876,8 @@
         "author": "markowihu",
         "license": "CC BY-SA 2.0"
       }
-    ]
+    ],
+    "category": "Manggha Museum of Japanese Art and Technology"
   },
   "40": {
     "wikidata": "Q6944417",
@@ -876,7 +906,8 @@
         "author": "photobeppus",
         "license": "CC BY-SA 2.0"
       }
-    ]
+    ],
+    "category": "Museum of Municipal Engineering in Kraków"
   },
   "42": {
     "wikidata": "Q6944430",
@@ -905,7 +936,8 @@
         "author": "Lollencja",
         "license": "CC BY-SA 3.0 pl"
       }
-    ]
+    ],
+    "category": "Museum of stained-glass in Kraków"
   },
   "43": {
     "wikidata": "Q377904",
@@ -934,7 +966,8 @@
         "author": "Pawelsuder",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Polish Aviation Museum"
   },
   "44": {
     "wikidata": "Q4793410",
@@ -963,7 +996,8 @@
         "author": "Januszk57",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "category": "Armia Krajowa Museum in Kraków"
   },
   "46": {
     "wikidata": "Q334336",
@@ -976,7 +1010,8 @@
         "author": "Jakub Hałun",
         "license": "CC BY-SA 3.0"
       }
-    ]
+    ],
+    "category": "Tyniec Abbey"
   },
   "49": {
     "wikidata": "Q819729",

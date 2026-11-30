@@ -241,6 +241,7 @@ p { margin: 0; }
   display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory;
   margin: -20px -16px 0; padding: 0; border-radius: 20px 20px 0 0;
   scrollbar-width: none;
+  overflow-anchor: none; /* don't keep the loader in view while photos are appended */
   --photo-h: clamp(170px, 52vw, 230px);
   height: var(--photo-h); min-height: var(--photo-h);
 }
@@ -262,3 +263,11 @@ p { margin: 0; }
 .callout.warn { background: color-mix(in srgb, #d9730d 18%, transparent); font-weight: 600; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .9rem; }
 .links a { color: var(--route); text-decoration: none; font-weight: 600; padding: 4px 0; }
+
+.photos:has(.photo) .photo.more { flex: 0 0 38%; display: grid; place-items: center; background: transparent; }
+.spinner {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 3px solid var(--border); border-top-color: var(--route);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
