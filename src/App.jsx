@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import museums from './data/museums.json';
 import photos from './data/photos.json';
 import MapView from './components/MapView.jsx';
@@ -10,8 +10,18 @@ import Legend from './components/Legend.jsx';
 import { groupColor } from './lib/groups.js';
 import { planRoute } from './lib/route.js';
 import {
-  loadAchievements, saveAchievements, requestPersistentStorage, exportAchievements, readBackupFile,
-} from './lib/storage.js';
+  loadData, saveData, stampDates, setStamp, setNote, merge, hasAnyData,
+  requestPersistentStorage, exportBackup, readBackupFile,
+} from './lib/store.js';
+import { readSyncLink, hasSyncInUrl, clearSyncFromUrl } from './lib/sync.js';
+import { useInstall, isIOS, isStandalone } from './lib/install.js';
+import SyncPanel from './components/SyncPanel.jsx';
+import ImportPreview from './components/ImportPreview.jsx';
+import InstallSheet from './components/InstallSheet.jsx';
+import { UpdateToast, InstallBanner, WelcomeCard } from './components/Toasts.jsx';
+
+const WELCOME_DONE = 'museumHero.welcomeDone';
+const welcomeDone = () => { try { return localStorage.getItem(WELCOME_DONE) === '1'; } catch { return true; } };
 
 const byId = new Map(museums.map((m) => [m.id, m]));
 
@@ -27,9 +37,13 @@ function getPosition() {
 }
 
 export default function App() {
-  const [achievements, setAchievements] = useState(loadAchievements);
+  const [data, setData] = useState(loadData);
+  const achievements = useMemo(() => stampDates(data), [data]);
   const [selectedId, setSelectedId] = useState(null);
-  const [panel, setPanel] = useState(null); // null | 'museum' | 'route' | 'list'
+  const [panel, setPanel] = useState(null); // null | 'museum' | 'route' | 'list' | 'sync' | 'install'
+  const [pendingImport, setPendingImport] = useState(null); // { result, summary, changed }
+  const install = useInstall();
+  const [showWelcome, setShowWelcome] = useState(() => isStandalone() && isIOS() && !welcomeDone() && !hasAnyData(loadData()));
   const [routeIds, setRouteIds] = useState([]);
   const [plan, setPlan] = useState(null);
   const [mode, setMode] = useState('walking');
@@ -43,8 +57,51 @@ export default function App() {
   const [popId, setPopId] = useState(null);
   const fileInput = useRef(null);
 
-  useEffect(() => saveAchievements(achievements), [achievements]);
+  const dataRef = useRef(data);
+  useEffect(() => {
+    dataRef.current = data;
+    saveData(data);
+  }, [data]);
   useEffect(() => requestPersistentStorage(), []);
+
+  const startImport = useCallback(async (text) => {
+    try {
+      const incoming = await readSyncLink(text);
+      setPendingImport(merge(dataRef.current, incoming));
+    } catch {
+      window.alert('That doesn’t look like a valid Museum Hero sync link.');
+    }
+  }, []);
+
+  // Opening a sync link (#sync=…) previews a merge.
+  useEffect(() => {
+    const check = () => {
+      if (!hasSyncInUrl()) return;
+      const hash = location.hash;
+      clearSyncFromUrl();
+      startImport(hash);
+    };
+    check();
+    window.addEventListener('hashchange', check);
+    return () => window.removeEventListener('hashchange', check);
+  }, [startImport]);
+
+  const confirmImport = () => {
+    // Re-merge against the latest data in case it changed while the dialog was open.
+    setData((cur) => merge(cur, pendingImport.result).result);
+    setPendingImport(null);
+    setShowWelcome(false);
+    setPanel(null);
+  };
+
+  const dismissWelcome = () => {
+    try { localStorage.setItem(WELCOME_DONE, '1'); } catch { /* ignore */ }
+    setShowWelcome(false);
+  };
+
+  const openInstall = async () => {
+    if (!(await install.prompt())) setPanel('install');
+  };
 
   const done = Object.keys(achievements).filter((id) => byId.has(+id)).length;
   const selected = selectedId != null ? byId.get(selectedId) : null;
@@ -65,7 +122,7 @@ export default function App() {
 
   const achieve = (id) => {
     const date = new Date().toISOString();
-    setAchievements((a) => ({ ...a, [id]: date }));
+    setData((d) => setStamp(d, id, date));
     setStamping({ id, date });
   };
   const finishStamping = useCallback(() => {
@@ -79,11 +136,7 @@ export default function App() {
   }, []);
   const remove = (id) => {
     if (!window.confirm('Remove the stamp for this museum?')) return;
-    setAchievements((a) => {
-      const next = { ...a };
-      delete next[id];
-      return next;
-    });
+    setData((d) => setStamp(d, id, null));
   };
 
   const buildRoute = async () => {
@@ -114,9 +167,7 @@ export default function App() {
     e.target.value = '';
     if (!file) return;
     try {
-      const imported = await readBackupFile(file);
-      setAchievements((a) => ({ ...a, ...imported }));
-      window.alert(`Imported ${Object.keys(imported).length} stamps.`);
+      setPendingImport(merge(dataRef.current, await readBackupFile(file)));
     } catch {
       window.alert('That file is not a valid Museum Hero backup.');
     }
@@ -150,10 +201,12 @@ export default function App() {
         <button className="icon-btn" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen}>⋯</button>
         {menuOpen && (
           <div className="menu" onClick={() => setMenuOpen(false)}>
-            <button onClick={() => exportAchievements(achievements)}>Save backup file</button>
+            <button onClick={() => setPanel('sync')}>Sync devices</button>
+            {!install.installed && <button onClick={openInstall}>Install app</button>}
+            <button onClick={() => exportBackup(data)}>Save backup file</button>
             <button onClick={() => fileInput.current?.click()}>Restore from backup</button>
             <p className="muted small">
-              Stamps are stored only in this browser on this device. Use a backup to move them.
+              Stamps and notes are stored only on this device. Use Sync devices to copy them to another one.
             </p>
           </div>
         )}
@@ -173,6 +226,8 @@ export default function App() {
           photoCategory={photos[selected.id]?.category}
           photoExclude={photos[selected.id]?.exclude}
           achievedAt={achievements[selected.id]}
+          note={data.notes[selected.id]}
+          onSaveNote={(n) => setData((d) => setNote(d, selected.id, n))}
           inRoute={routeIds.includes(selected.id)}
           justStamped={stamping?.id === selected.id}
           onAchieve={() => achieve(selected.id)}
@@ -209,6 +264,40 @@ export default function App() {
           onClose={() => setPanel(null)}
         />
       )}
+
+      {panel === 'sync' && (
+        <SyncPanel
+          data={data}
+          onPaste={startImport}
+          onSaveBackup={() => exportBackup(data)}
+          onRestoreBackup={() => fileInput.current?.click()}
+          onClose={() => setPanel(null)}
+        />
+      )}
+
+      {panel === 'install' && (
+        <InstallSheet ios={install.ios} onClose={() => setPanel(null)} onOpenSync={() => setPanel('sync')} />
+      )}
+
+      {pendingImport && (
+        <ImportPreview
+          summary={pendingImport.summary}
+          changed={pendingImport.changed}
+          showInstalledHint={isIOS() && !isStandalone()}
+          onConfirm={confirmImport}
+          onCancel={() => setPendingImport(null)}
+        />
+      )}
+
+      <div className="toasts">
+        <UpdateToast />
+        {showWelcome && !panel && (
+          <WelcomeCard onPaste={() => { dismissWelcome(); setPanel('sync'); }} onDismiss={dismissWelcome} />
+        )}
+        {install.showBanner && !panel && !showWelcome && (
+          <InstallBanner ios={install.ios} onInstall={() => { install.dismiss(); openInstall(); }} onDismiss={install.dismiss} />
+        )}
+      </div>
 
       {stamping && (
         <StampOverlay

@@ -2,11 +2,12 @@ import { navigateUrl, googlePhotosUrl } from '../lib/route.js';
 import { groupColor } from '../lib/groups.js';
 import Stamp from './Stamp.jsx';
 import PhotoStrip from './PhotoStrip.jsx';
+import NotesEditor from './NotesEditor.jsx';
 
 const formatDate = (iso) =>
   new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 
-export default function MuseumSheet({ museum, photos, photoCategory, photoExclude, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
+export default function MuseumSheet({ museum, photos, photoCategory, photoExclude, achievedAt, note, onSaveNote, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
   const color = groupColor(museum.group);
   return (
     <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
@@ -53,6 +54,8 @@ export default function MuseumSheet({ museum, photos, photoCategory, photoExclud
         )}
         <button className="btn" onClick={onToggleRoute}>{inRoute ? 'Remove from route' : 'Add to route'}</button>
       </div>
+
+      <NotesEditor key={museum.id} note={note} onSave={onSaveNote} />
 
       <div className="links">
         {museum.tickets && (
