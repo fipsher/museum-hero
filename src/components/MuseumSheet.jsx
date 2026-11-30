@@ -1,11 +1,15 @@
 import { navigateUrl } from '../lib/route.js';
+import { groupColor } from '../lib/groups.js';
+import Stamp from './Stamp.jsx';
 
 const formatDate = (iso) =>
   new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 
-export default function MuseumSheet({ museum, achievedAt, inRoute, onAchieve, onRemove, onToggleRoute, onClose }) {
+export default function MuseumSheet({ museum, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
+  const color = groupColor(museum.group);
   return (
-    <section className="sheet" aria-label={museum.name}>
+    <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
+      {achievedAt && <Stamp museum={museum} date={achievedAt} color={color} size={96} className={`sheet-stamp ${justStamped ? 'late' : ''}`} />}
       <button className="sheet-close" onClick={onClose} aria-label="Close">×</button>
       <div className="sheet-head">
         <span className={`badge ${achievedAt ? 'achieved' : ''}`}>{museum.id}</span>
@@ -22,7 +26,7 @@ export default function MuseumSheet({ museum, achievedAt, inRoute, onAchieve, on
       </div>
 
       <p className="meta">
-        <span>{museum.group}</span> · <span>{museum.address}</span>
+        <span className="group-tag"><i className="dot" />{museum.group}</span> · <span>{museum.address}</span>
       </p>
       {museum.notes && <p className="notes">{museum.notes}</p>}
 
