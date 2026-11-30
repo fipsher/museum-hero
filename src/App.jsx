@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import museums from './data/museums.json';
+import photos from './data/photos.json';
 import MapView from './components/MapView.jsx';
 import MuseumSheet from './components/MuseumSheet.jsx';
 import RoutePanel from './components/RoutePanel.jsx';
@@ -168,6 +169,7 @@ export default function App() {
       {panel === 'museum' && selected && (
         <MuseumSheet
           museum={selected}
+          photos={photos[selected.id]?.photos}
           achievedAt={achievements[selected.id]}
           inRoute={routeIds.includes(selected.id)}
           justStamped={stamping?.id === selected.id}

@@ -1,29 +1,41 @@
-import { navigateUrl } from '../lib/route.js';
+import { navigateUrl, googlePhotosUrl } from '../lib/route.js';
 import { groupColor } from '../lib/groups.js';
 import Stamp from './Stamp.jsx';
+import PhotoStrip from './PhotoStrip.jsx';
 
 const formatDate = (iso) =>
   new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 
-export default function MuseumSheet({ museum, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
+export default function MuseumSheet({ museum, photos, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
   const color = groupColor(museum.group);
   return (
     <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
-      {achievedAt && <Stamp museum={museum} date={achievedAt} color={color} size={96} className={`sheet-stamp ${justStamped ? 'late' : ''}`} />}
       <button className="sheet-close" onClick={onClose} aria-label="Close">×</button>
-      <div className="sheet-head">
-        <span className={`badge ${achievedAt ? 'achieved' : ''}`}>{museum.id}</span>
-        <div>
-          <h2>
-            {museum.name} {museum.mustSee && <span className="star" title="Must-see">★</span>}
-          </h2>
-          <p className="muted">{museum.polishName}</p>
+      <PhotoStrip key={museum.id} photos={photos} name={museum.name} />
+
+      <div className="sheet-top">
+        {achievedAt && <Stamp museum={museum} date={achievedAt} color={color} size={96} className={`sheet-stamp ${justStamped ? 'late' : ''}`} />}
+        <div className="sheet-head">
+          <span className={`badge ${achievedAt ? 'achieved' : ''}`}>{museum.id}</span>
+          <div>
+            <h2>
+              {museum.name} {museum.mustSee && <span className="star" title="Must-see">★</span>}
+            </h2>
+            <p className="muted">{museum.polishName}</p>
+          </div>
+        </div>
+        <div className={`status ${achievedAt ? 'done' : ''}`}>
+          {achievedAt ? <>✓ Stamp collected · {formatDate(achievedAt)}</> : 'Not visited yet'}
         </div>
       </div>
 
-      <div className={`status ${achievedAt ? 'done' : ''}`}>
-        {achievedAt ? <>✓ Stamp collected · {formatDate(achievedAt)}</> : 'Not visited yet'}
-      </div>
+      {museum.closed && <p className="callout warn">⚠︎ {museum.closed}</p>}
+      {museum.free && (
+        <p className="callout free">
+          <strong>Free entry:</strong> {museum.free}
+          <small className="muted"> · Rules change; check the website before you go.</small>
+        </p>
+      )}
 
       <p className="meta">
         <span className="group-tag"><i className="dot" />{museum.group}</span> · <span>{museum.address}</span>
@@ -40,6 +52,18 @@ export default function MuseumSheet({ museum, achievedAt, inRoute, justStamped, 
           <button className="btn success" onClick={onAchieve}>Collect stamp</button>
         )}
         <button className="btn" onClick={onToggleRoute}>{inRoute ? 'Remove from route' : 'Add to route'}</button>
+      </div>
+
+      <div className="links">
+        {museum.tickets && (
+          <a href={museum.tickets} target="_blank" rel="noopener noreferrer">🎟 Buy tickets</a>
+        )}
+        {museum.website && (
+          <a href={museum.website} target="_blank" rel="noopener noreferrer">
+            ↗ {museum.tickets ? 'Museum website' : 'Website & tickets'}
+          </a>
+        )}
+        <a href={googlePhotosUrl(museum)} target="_blank" rel="noopener noreferrer">📷 More photos on Google Maps</a>
       </div>
     </section>
   );

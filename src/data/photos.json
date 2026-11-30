@@ -1,0 +1,994 @@
+{
+  "1": {
+    "wikidata": "Q18820",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Wawel_on_Wisla.JPG/960px-Wawel_on_Wisla.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Wawel_on_Wisla.JPG",
+        "author": "Stanislau 93",
+        "license": "CC BY-SA 3.0 pl"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/-i---i-_%284605054810%29.jpg/960px--i---i-_%284605054810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 608,
+        "page": "https://commons.wikimedia.org/wiki/File:-i---i-_(4605054810).jpg",
+        "author": "Monica Kelly",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/01390Krak%C3%B3w%2C_zesp%C3%B3%C5%82_Wzg%C3%B3rza_Wawelskiego.jpg/960px-01390Krak%C3%B3w%2C_zesp%C3%B3%C5%82_Wzg%C3%B3rza_Wawelskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:01390Krak%C3%B3w,_zesp%C3%B3%C5%82_Wzg%C3%B3rza_Wawelskiego.jpg",
+        "author": "Daniel.zolopa",
+        "license": "CC BY-SA 3.0 pl"
+      }
+    ]
+  },
+  "2": {
+    "wikidata": "Q6944418",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Krakow_WawelMuseum_A21.jpg/960px-Krakow_WawelMuseum_A21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 663,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakow_WawelMuseum_A21.jpg",
+        "author": "Ludvig14",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "3": {
+    "wikidata": "Q195311",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Building_of_the_National_Museum_in_Krak%C3%B3w%2C_01.jpg/960px-Building_of_the_National_Museum_in_Krak%C3%B3w%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 632,
+        "page": "https://commons.wikimedia.org/wiki/File:Building_of_the_National_Museum_in_Krak%C3%B3w,_01.jpg",
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "4": {
+    "wikidata": "Q7635861",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sukiennice_1.jpg/960px-Sukiennice_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Sukiennice_1.jpg",
+        "author": "Mateusz Giełczyński",
+        "license": "CC BY-SA 3.0 pl"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Krak%C3%B3w_Sukiennice_11.jpg/960px-Krak%C3%B3w_Sukiennice_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Sukiennice_11.jpg",
+        "author": "Zala",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "5": {
+    "wikidata": "Q1450630",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 605,
+        "page": "https://commons.wikimedia.org/wiki/File:Czartoryski_Palace,_17-19_%C5%9Bwi%C4%99tego_Jana_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Zygmunt Put",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2025%2C_Krak%C3%B3w%2C_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich%2C_Ulica_Pijarska_%285%29.jpg/960px-2025%2C_Krak%C3%B3w%2C_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich%2C_Ulica_Pijarska_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_Krak%C3%B3w,_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich,_Ulica_Pijarska_(5).jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2025%2C_Krak%C3%B3w%2C_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich%2C_Ulica_Pijarska_%287%29.jpg/960px-2025%2C_Krak%C3%B3w%2C_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich%2C_Ulica_Pijarska_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 493,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_Krak%C3%B3w,_Muzeum_Ksi%C4%85%C5%BCat_Czartoryjskich,_Ulica_Pijarska_(7).jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "7": {
+    "wikidata": "Q1348017",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bishop_Ciolek_Palace_02.JPG/960px-Bishop_Ciolek_Palace_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1200,
+        "page": "https://commons.wikimedia.org/wiki/File:Bishop_Ciolek_Palace_02.JPG",
+        "author": "Cancre",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_01.JPG/960px-616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_01.JPG",
+        "author": "Januszk57",
+        "license": "CC BY-SA 3.0 pl"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_02.JPG/960px-616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:616927_ma%C5%82opolska_Krak%C3%B3w_Kanonicza_pa%C5%82ac_Erazma_Cio%C5%82ka_02.JPG",
+        "author": "Januszk57",
+        "license": "CC BY-SA 3.0 pl"
+      }
+    ]
+  },
+  "8": {
+    "wikidata": "Q11734204",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Szo%C5%82ayskich_Tenement_House%2C_9_Szczepa%C5%84ski_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Szo%C5%82ayskich_Tenement_House%2C_9_Szczepa%C5%84ski_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 519,
+        "page": "https://commons.wikimedia.org/wiki/File:Szo%C5%82ayskich_Tenement_House,_9_Szczepa%C5%84ski_Square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Jeremiah Z. Cockroach",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/W%C5%82odzimierz_Tetmajer_-_Stara_piosenka.jpg/960px-W%C5%82odzimierz_Tetmajer_-_Stara_piosenka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 565,
+        "page": "https://commons.wikimedia.org/wiki/File:W%C5%82odzimierz_Tetmajer_-_Stara_piosenka.jpg",
+        "author": "Włodzimierz Tetmajer",
+        "license": "Public domain"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2025%2C_Krak%C3%B3w%2C_Szczepa%C5%84ska_11_%2810%29.jpg/960px-2025%2C_Krak%C3%B3w%2C_Szczepa%C5%84ska_11_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_Krak%C3%B3w,_Szczepa%C5%84ska_11_(10).jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "9": {
+    "wikidata": "Q998674",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dom.Jana.Matejki.jpg/960px-Dom.Jana.Matejki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1536,
+        "page": "https://commons.wikimedia.org/wiki/File:Dom.Jana.Matejki.jpg",
+        "author": "Julo, using",
+        "license": "Public domain"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/0067Krak%C3%B3w.JPG/960px-0067Krak%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:0067Krak%C3%B3w.JPG",
+        "author": "Rj1979",
+        "license": "Public domain"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/0065Krak%C3%B3w.JPG/960px-0065Krak%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1200,
+        "page": "https://commons.wikimedia.org/wiki/File:0065Krak%C3%B3w.JPG",
+        "author": "Rj1979",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "10": {
+    "wikidata": "Q1715072",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/J%C3%B3zef_Mehoffer%27s_House%2C_26_Krupnicza_street%2C_Krak%C3%B3w%2C_Poland.jpg/960px-J%C3%B3zef_Mehoffer%27s_House%2C_26_Krupnicza_street%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 413,
+        "page": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Mehoffer%27s_House,_26_Krupnicza_street,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Dom_J%C3%B3zefa_Mehoffera_tablica_informacyjna.jpg/960px-Dom_J%C3%B3zefa_Mehoffera_tablica_informacyjna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 461,
+        "page": "https://commons.wikimedia.org/wiki/File:Dom_J%C3%B3zefa_Mehoffera_tablica_informacyjna.jpg",
+        "author": "Archiwald",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dom_Mehoffera_z_muralem.jpg/960px-Dom_Mehoffera_z_muralem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 609,
+        "page": "https://commons.wikimedia.org/wiki/File:Dom_Mehoffera_z_muralem.jpg",
+        "author": "Panek",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "11": {
+    "wikidata": "Q1321083",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Muzeum_Wypianskiego2.jpg/960px-Muzeum_Wypianskiego2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Wypianskiego2.jpg",
+        "author": "Cancre",
+        "license": "CC BY-SA 2.5"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/0099Krak%C3%B3w.JPG/960px-0099Krak%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1200,
+        "page": "https://commons.wikimedia.org/wiki/File:0099Krak%C3%B3w.JPG",
+        "author": "Rj1979",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "12": {
+    "wikidata": "Q1338606",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg/960px-Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 663,
+        "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg",
+        "author": "Marcin Zieliński",
+        "license": "CC BY 2.5"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_1.JPG/960px-617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_1.JPG",
+        "author": "Januszk57",
+        "license": "CC BY-SA 3.0 pl"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_11.JPG/960px-617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:617185_Krak%C3%B3w_Pi%C5%82sudskiego_10_i_12_pa%C5%82ac_11.JPG",
+        "author": "Januszk57",
+        "license": "CC BY-SA 3.0 pl"
+      }
+    ]
+  },
+  "13": {
+    "wikidata": "Q11749876",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pod_Krzysztofory_Palace%2C_35_Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Pod_Krzysztofory_Palace%2C_35_Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 578,
+        "page": "https://commons.wikimedia.org/wiki/File:Pod_Krzysztofory_Palace,_35_Main_Market_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Zygmunt Put Zetpe0202",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/02018_0577_Muzeum_Historyczne_Miasta_Krakowa.jpg/960px-02018_0577_Muzeum_Historyczne_Miasta_Krakowa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 596,
+        "page": "https://commons.wikimedia.org/wiki/File:02018_0577_Muzeum_Historyczne_Miasta_Krakowa.jpg",
+        "author": "Silar",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/07Krak%C3%B3w.JPG/960px-07Krak%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:07Krak%C3%B3w.JPG",
+        "author": "Rj1979",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "14": {
+    "wikidata": "Q5420576",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Rynek_Underground%2C_2010.jpg/960px-Rynek_Underground%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:Rynek_Underground,_2010.jpg",
+        "author": "Robin",
+        "license": "CC BY 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cart_-_Rynek_Underground_%289159113128%29.jpg/960px-Cart_-_Rynek_Underground_%289159113128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:Cart_-_Rynek_Underground_(9159113128).jpg",
+        "author": "Jorge Láscar from Australia",
+        "license": "CC BY 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Clothing_-_Rynek_Underground_%289159210736%29.jpg/960px-Clothing_-_Rynek_Underground_%289159210736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:Clothing_-_Rynek_Underground_(9159210736).jpg",
+        "author": "Jorge Láscar from Australia",
+        "license": "CC BY 2.0"
+      }
+    ]
+  },
+  "15": {
+    "wikidata": "Q1786361",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Krakau_-_Rathausturm.jpg/960px-Krakau_-_Rathausturm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1595,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakau_-_Rathausturm.jpg",
+        "author": "Taxiarchos228",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/-i---i-_%284605057730%29.jpg/960px--i---i-_%284605057730%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 608,
+        "page": "https://commons.wikimedia.org/wiki/File:-i---i-_(4605057730).jpg",
+        "author": "Monica Kelly",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2017-05-31_Wie%C5%BCa_Ratuszowa_w_Krakowie_3.jpg/960px-2017-05-31_Wie%C5%BCa_Ratuszowa_w_Krakowie_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2017-05-31_Wie%C5%BCa_Ratuszowa_w_Krakowie_3.jpg",
+        "author": "Maksym Kozlenko",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "16": {
+    "wikidata": "Q807309",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 535,
+        "page": "https://commons.wikimedia.org/wiki/File:Barbican,_Florian_Gate_and_Planty_Park,_Basztowa_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Jeremiah Z. Cockroach",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/0045_Barbican.jpg/960px-0045_Barbican.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:0045_Barbican.jpg",
+        "author": "Necrothesp",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/0048_Barbican_from_North.jpg/960px-0048_Barbican_from_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:0048_Barbican_from_North.jpg",
+        "author": "Necrothesp",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "17": {
+    "wikidata": "Q11734077",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hipolit%C3%B3w_house%2C_3_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Hipolit%C3%B3w_house%2C_3_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1018,
+        "page": "https://commons.wikimedia.org/wiki/File:Hipolit%C3%B3w_house,_3_Mariacki_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Zygmunt Put",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2025%2C_pl._Mariacki_3_Krak%C3%B3w%2C_Kamienica_Hipolit%C3%B3w%2C_6.jpg/960px-2025%2C_pl._Mariacki_3_Krak%C3%B3w%2C_Kamienica_Hipolit%C3%B3w%2C_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_pl._Mariacki_3_Krak%C3%B3w,_Kamienica_Hipolit%C3%B3w,_6.jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2025%2C_pl._Mariacki_3_Krak%C3%B3w%2C_Kamienica_Hipolit%C3%B3w%2C_7.jpg/960px-2025%2C_pl._Mariacki_3_Krak%C3%B3w%2C_Kamienica_Hipolit%C3%B3w%2C_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_pl._Mariacki_3_Krak%C3%B3w,_Kamienica_Hipolit%C3%B3w,_7.jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "18": {
+    "wikidata": "Q3502453",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alte_Synagoge_%28Krakau%29.jpg/960px-Alte_Synagoge_%28Krakau%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 401,
+        "page": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_(Krakau).jpg",
+        "author": "Marco Almbauer",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/00150_Krak%C3%B3w%2C_synagoga_Stara%2C_ob._Muzeum_Historyczne_m._Krakowa%2C_XV%2C_XVI%2C_XX.jpg/960px-00150_Krak%C3%B3w%2C_synagoga_Stara%2C_ob._Muzeum_Historyczne_m._Krakowa%2C_XV%2C_XVI%2C_XX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 757,
+        "page": "https://commons.wikimedia.org/wiki/File:00150_Krak%C3%B3w,_synagoga_Stara,_ob._Muzeum_Historyczne_m._Krakowa,_XV,_XVI,_XX.jpg",
+        "author": "Daniel.zolopa",
+        "license": "CC BY-SA 3.0 pl"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/00160_Krak%C3%B3w%2C_synagoga_Stara%2C_ob._Muzeum_Historyczne_m._Krakowa%2C_XV%2C_XVI%2C_XX.jpg/960px-00160_Krak%C3%B3w%2C_synagoga_Stara%2C_ob._Muzeum_Historyczne_m._Krakowa%2C_XV%2C_XVI%2C_XX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 545,
+        "page": "https://commons.wikimedia.org/wiki/File:00160_Krak%C3%B3w,_synagoga_Stara,_ob._Muzeum_Historyczne_m._Krakowa,_XV,_XVI,_XX.jpg",
+        "author": "Daniel.zolopa",
+        "license": "CC BY-SA 3.0 pl"
+      }
+    ]
+  },
+  "19": {
+    "wikidata": "Q286522",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg/960px-Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg",
+        "author": "Pymouss",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Deutsch_Emailwaren_Fabrik.jpg/960px-Deutsch_Emailwaren_Fabrik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Deutsch_Emailwaren_Fabrik.jpg",
+        "author": "Traveller008",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "20": {
+    "wikidata": "Q5101454",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pharmacy_Pod_Orlem_%28under_the_Eagle%29%2C_18_Bohaterow_Getta_%28Ghetto_Heroes%29_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg/960px-Pharmacy_Pod_Orlem_%28under_the_Eagle%29%2C_18_Bohaterow_Getta_%28Ghetto_Heroes%29_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 594,
+        "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Orlem_(under_the_Eagle),_18_Bohaterow_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krakow,_Poland.jpg",
+        "author": "Zygmunt Put Zetpe0202",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Apteka_pod_Orlem_-_panoramio.jpg/960px-Apteka_pod_Orlem_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Apteka_pod_Orlem_-_panoramio.jpg",
+        "author": "Mister No",
+        "license": "CC BY 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Apteka_pod_Or%C5%82em_%288596740093%29.jpg/960px-Apteka_pod_Or%C5%82em_%288596740093%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Apteka_pod_Or%C5%82em_(8596740093).jpg",
+        "author": "Piotr Drabik from Poland",
+        "license": "CC BY 2.0"
+      }
+    ]
+  },
+  "21": {
+    "wikidata": "Q7227420",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Dom_%C5%9Al%C4%85ski.jpg/960px-Dom_%C5%9Al%C4%85ski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Dom_%C5%9Al%C4%85ski.jpg",
+        "author": "Delimata",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "23": {
+    "wikidata": "Q11787196",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Museum_of_Polish_People%27s_Republic_%28former_movie_theater_Swiatowid%29%2C_1_Centrum_E%2C_Nowa_Huta%2C_Krakow%2C_Poland.jpg/960px-Museum_of_Polish_People%27s_Republic_%28former_movie_theater_Swiatowid%29%2C_1_Centrum_E%2C_Nowa_Huta%2C_Krakow%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 547,
+        "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Polish_People%27s_Republic_(former_movie_theater_Swiatowid),_1_Centrum_E,_Nowa_Huta,_Krakow,_Poland.jpg",
+        "author": "Zygmunt Put Zetpe0202",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "24": {
+    "wikidata": "Q7309266",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rydlowka_manor_house%2C_28_Tetmajera_street%2C_Bronowice_Ma%C5%82e%2C_Krakow%2C_Poland.jpg/960px-Rydlowka_manor_house%2C_28_Tetmajera_street%2C_Bronowice_Ma%C5%82e%2C_Krakow%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 460,
+        "page": "https://commons.wikimedia.org/wiki/File:Rydlowka_manor_house,_28_Tetmajera_street,_Bronowice_Ma%C5%82e,_Krakow,_Poland.jpg",
+        "author": "Zygmunt Put Zetpe0202",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio_%281%29.jpg/960px-Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio_(1).jpg",
+        "author": "MSzybalski",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio.jpg/960px-Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Budunki_za_Muzeum_M%C5%82odej_Polski_-_panoramio.jpg",
+        "author": "MSzybalski",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "25": {
+    "wikidata": "Q9261755",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Poland_Krakow_Fort_F52a.jpg/960px-Poland_Krakow_Fort_F52a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:Poland_Krakow_Fort_F52a.jpg",
+        "author": "Szporwolik",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fort_52a_%22%C5%81apianka%22_-_panoramio_%281%29.jpg/960px-Fort_52a_%22%C5%81apianka%22_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 677,
+        "page": "https://commons.wikimedia.org/wiki/File:Fort_52a_%22%C5%81apianka%22_-_panoramio_(1).jpg",
+        "author": "MSzybalski",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Fort_52a_%22%C5%81apianka%22_-_panoramio_%2810%29.jpg/960px-Fort_52a_%22%C5%81apianka%22_-_panoramio_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 677,
+        "page": "https://commons.wikimedia.org/wiki/File:Fort_52a_%22%C5%81apianka%22_-_panoramio_(10).jpg",
+        "author": "MSzybalski",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "27": {
+    "wikidata": "Q129179442",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Krakow_mural_Thesaurus_Cracoviensis_1.jpg/960px-Krakow_mural_Thesaurus_Cracoviensis_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakow_mural_Thesaurus_Cracoviensis_1.jpg",
+        "author": "Andrzej Otrębski",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "28": {
+    "wikidata": "Q326670",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Galicia_Jewish_Museum%2C_18_Dajw%C3%B3r_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Galicia_Jewish_Museum%2C_18_Dajw%C3%B3r_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 586,
+        "page": "https://commons.wikimedia.org/wiki/File:Galicia_Jewish_Museum,_18_Dajw%C3%B3r_Street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Jeremiah Z. Cockroach",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "29": {
+    "wikidata": "Q919596",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg/960px-%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 720,
+        "page": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg",
+        "author": "C messier",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2025%2C_ul._Go%C5%82%C4%99bia_24%2C_Krak%C3%B3w%2C_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego%2C_1.jpg/960px-2025%2C_ul._Go%C5%82%C4%99bia_24%2C_Krak%C3%B3w%2C_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego%2C_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_ul._Go%C5%82%C4%99bia_24,_Krak%C3%B3w,_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego,_1.jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025%2C_ul._Go%C5%82%C4%99bia_24%2C_Krak%C3%B3w%2C_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego%2C_16.jpg/960px-2025%2C_ul._Go%C5%82%C4%99bia_24%2C_Krak%C3%B3w%2C_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego%2C_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:2025,_ul._Go%C5%82%C4%99bia_24,_Krak%C3%B3w,_Collegium_Maius_Uniwersytetu_Jagiello%C5%84skiego,_16.jpg",
+        "author": "Igor123121",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "31": {
+    "wikidata": "Q16580065",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DSCF9932.JPG/960px-DSCF9932.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:DSCF9932.JPG",
+        "author": "Krzyycho",
+        "license": "CC BY 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DSCF9925.JPG/960px-DSCF9925.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:DSCF9925.JPG",
+        "author": "Krzyycho",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DSCF9929.JPG/960px-DSCF9929.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:DSCF9929.JPG",
+        "author": "Krzyycho",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "32": {
+    "wikidata": "Q6944411",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Muzeum_Geologiczne_PAN_w_Krakowie.jpg/960px-Muzeum_Geologiczne_PAN_w_Krakowie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 668,
+        "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Geologiczne_PAN_w_Krakowie.jpg",
+        "author": "Delimata",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "34": {
+    "wikidata": "Q3329434",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/MuzeumArcheologiczne-WidokOdStronyPlant-POL%2C_Krak%C3%B3w.jpg/960px-MuzeumArcheologiczne-WidokOdStronyPlant-POL%2C_Krak%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 480,
+        "page": "https://commons.wikimedia.org/wiki/File:MuzeumArcheologiczne-WidokOdStronyPlant-POL,_Krak%C3%B3w.jpg",
+        "author": "Mach240390",
+        "license": "CC BY 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/DSC_0600_%282%29_Life_and_Death_in_the_Shadow_of_the_Vesuvius_from_the_collction_of_the_Archaeological_Museum_Naples%2C_Gladiator_helmet%2C_Pro_Antica.jpg/960px-DSC_0600_%282%29_Life_and_Death_in_the_Shadow_of_the_Vesuvius_from_the_collction_of_the_Archaeological_Museum_Naples%2C_Gladiator_helmet%2C_Pro_Antica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 597,
+        "page": "https://commons.wikimedia.org/wiki/File:DSC_0600_(2)_Life_and_Death_in_the_Shadow_of_the_Vesuvius_from_the_collction_of_the_Archaeological_Museum_Naples,_Gladiator_helmet,_Pro_Antica.jpg",
+        "author": "Silar",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Garden_at_the_Archeological_Museum_of_Krakow.jpg/960px-Garden_at_the_Archeological_Museum_of_Krakow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 591,
+        "page": "https://commons.wikimedia.org/wiki/File:Garden_at_the_Archeological_Museum_of_Krakow.jpg",
+        "author": "Skelanard",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "35": {
+    "wikidata": "Q194616",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/City_Hall_of_the_former_City_of_Kazimierz%2C_1_Wolnica_square%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-City_Hall_of_the_former_City_of_Kazimierz%2C_1_Wolnica_square%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 594,
+        "page": "https://commons.wikimedia.org/wiki/File:City_Hall_of_the_former_City_of_Kazimierz,_1_Wolnica_square,_Kazimierz,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Zygmunt Put Zetpe0202",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Etnographical_Museum_in_Krak%C3%B3w_%281%29.jpg/960px-Etnographical_Museum_in_Krak%C3%B3w_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Etnographical_Museum_in_Krak%C3%B3w_(1).jpg",
+        "author": "Michał Bulsa",
+        "license": "CC0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Etnographical_Museum_in_Krak%C3%B3w_%283%29.jpg/960px-Etnographical_Museum_in_Krak%C3%B3w_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 676,
+        "page": "https://commons.wikimedia.org/wiki/File:Etnographical_Museum_in_Krak%C3%B3w_(3).jpg",
+        "author": "Michał Bulsa",
+        "license": "CC0"
+      }
+    ]
+  },
+  "36": {
+    "wikidata": "Q6944406",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Krakow_Kanonicza19_C50.jpg/960px-Krakow_Kanonicza19_C50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 962,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakow_Kanonicza19_C50.jpg",
+        "author": "Ludvig14",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cracovia_en_2024_-_BugWarp_%2855%29.jpg/960px-Cracovia_en_2024_-_BugWarp_%2855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Cracovia_en_2024_-_BugWarp_(55).jpg",
+        "author": "BugWarp",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Krakow_2024_453_Archdiocesan_Museum.jpg/960px-Krakow_2024_453_Archdiocesan_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 625,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakow_2024_453_Archdiocesan_Museum.jpg",
+        "author": "Scotch Mist",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "37": {
+    "wikidata": "Q11787222",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2727_MOCAK_2011.jpg/960px-2727_MOCAK_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 601,
+        "page": "https://commons.wikimedia.org/wiki/File:2727_MOCAK_2011.jpg",
+        "author": "Mocak",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2014_Karolina_Kowalska_Lampshades_for_Neon_Bulbs_installation_in_MOCAK.jpg/960px-2014_Karolina_Kowalska_Lampshades_for_Neon_Bulbs_installation_in_MOCAK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 603,
+        "page": "https://commons.wikimedia.org/wiki/File:2014_Karolina_Kowalska_Lampshades_for_Neon_Bulbs_installation_in_MOCAK.jpg",
+        "author": "Karolina Kowalska",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20240625_193720_MOCAK_-_Museum_of_Contemporary_Art_in_Krak%C3%B3w_01.jpg/960px-20240625_193720_MOCAK_-_Museum_of_Contemporary_Art_in_Krak%C3%B3w_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:20240625_193720_MOCAK_-_Museum_of_Contemporary_Art_in_Krak%C3%B3w_01.jpg",
+        "author": "Dwxn",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "38": {
+    "wikidata": "Q11691646",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20200826_Cricoteka_w_Krakowie_1819_1345.jpg/960px-20200826_Cricoteka_w_Krakowie_1819_1345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 598,
+        "page": "https://commons.wikimedia.org/wiki/File:20200826_Cricoteka_w_Krakowie_1819_1345.jpg",
+        "author": "Jakub Hałun",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Contour_walk_on_Kantor_Art_Museum_-_panoramio.jpg/960px-Contour_walk_on_Kantor_Art_Museum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 596,
+        "page": "https://commons.wikimedia.org/wiki/File:Contour_walk_on_Kantor_Art_Museum_-_panoramio.jpg",
+        "author": "*fiedler*",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cricoteka_%2816024%29.jpg/960px-Cricoteka_%2816024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Cricoteka_(16024).jpg",
+        "author": "Rc1959",
+        "license": "CC0"
+      }
+    ]
+  },
+  "39": {
+    "wikidata": "Q572206",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology%2C_26_Konopnickiej_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg/960px-%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology%2C_26_Konopnickiej_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 534,
+        "page": "https://commons.wikimedia.org/wiki/File:%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology,_26_Konopnickiej_Street,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg",
+        "author": "Jeremiah Z. Cockroach",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/20230526_Krakow-samples-09_%2852976198250%29.jpg/960px-20230526_Krakow-samples-09_%2852976198250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:20230526_Krakow-samples-09_(52976198250).jpg",
+        "author": "markowihu",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20230526_Krakow-samples-10_%2852976198245%29.jpg/960px-20230526_Krakow-samples-10_%2852976198245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:20230526_Krakow-samples-10_(52976198245).jpg",
+        "author": "markowihu",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  },
+  "40": {
+    "wikidata": "Q6944417",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Krakow_EngineeringMuseum_8164.jpg/960px-Krakow_EngineeringMuseum_8164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Krakow_EngineeringMuseum_8164.jpg",
+        "author": "Ludvig14",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2018-10-30_PL_Krak%C3%B3w_I_Stare_Miasto%2C_%C5%9Awi%C4%99tego_Wawrzy%C5%84ca%2C_Muzeum_In%C5%BCynierii_Miejskiej_%2851115569393%29.jpg/960px-2018-10-30_PL_Krak%C3%B3w_I_Stare_Miasto%2C_%C5%9Awi%C4%99tego_Wawrzy%C5%84ca%2C_Muzeum_In%C5%BCynierii_Miejskiej_%2851115569393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 459,
+        "page": "https://commons.wikimedia.org/wiki/File:2018-10-30_PL_Krak%C3%B3w_I_Stare_Miasto,_%C5%9Awi%C4%99tego_Wawrzy%C5%84ca,_Muzeum_In%C5%BCynierii_Miejskiej_(51115569393).jpg",
+        "author": "Paul Korecky",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/A_view_of_Krakow_%28Poland%29_%289146572456%29.jpg/960px-A_view_of_Krakow_%28Poland%29_%289146572456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Krakow_(Poland)_(9146572456).jpg",
+        "author": "photobeppus",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  },
+  "42": {
+    "wikidata": "Q6944430",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Museum_of_stained_glass%2C_Krak%C3%B3w.JPG/960px-Museum_of_stained_glass%2C_Krak%C3%B3w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 1227,
+        "page": "https://commons.wikimedia.org/wiki/File:Museum_of_stained_glass,_Krak%C3%B3w.JPG",
+        "author": "Cancre",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Award_to_S._G._Zelenski_for_work_at_the_1925_Paris_Exposition_%285067700828%29.jpg/960px-Award_to_S._G._Zelenski_for_work_at_the_1925_Paris_Exposition_%285067700828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 636,
+        "page": "https://commons.wikimedia.org/wiki/File:Award_to_S._G._Zelenski_for_work_at_the_1925_Paris_Exposition_(5067700828).jpg",
+        "author": "Sandra Cohen-Rose and Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Krak%C3%B3w%2C_al._Krasi%C5%84skiego_21_%281%29.JPG/960px-Krak%C3%B3w%2C_al._Krasi%C5%84skiego_21_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 675,
+        "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w,_al._Krasi%C5%84skiego_21_(1).JPG",
+        "author": "Lollencja",
+        "license": "CC BY-SA 3.0 pl"
+      }
+    ]
+  },
+  "43": {
+    "wikidata": "Q377904",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/20180919-DJI_0726.jpg/960px-20180919-DJI_0726.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:20180919-DJI_0726.jpg",
+        "author": "Pawelsuder",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20180919-DJI_0754.jpg/960px-20180919-DJI_0754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:20180919-DJI_0754.jpg",
+        "author": "Pawelsuder",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20180919-DJI_0766.jpg/960px-20180919-DJI_0766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:20180919-DJI_0766.jpg",
+        "author": "Pawelsuder",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "44": {
+    "wikidata": "Q4793410",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Muzeum_AK.jpg/960px-Muzeum_AK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 601,
+        "page": "https://commons.wikimedia.org/wiki/File:Muzeum_AK.jpg",
+        "author": "Muzeum1942",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_dziedziniec.jpg/960px-Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_dziedziniec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_dziedziniec.jpg",
+        "author": "Januszk57",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_wn%C4%99trze.jpg/960px-Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_wn%C4%99trze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 600,
+        "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_ul._Wita_Stwosza_12_Muzeum_Armii_Krajowej_wn%C4%99trze.jpg",
+        "author": "Januszk57",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "46": {
+    "wikidata": "Q334336",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/20140309_Krakow_Opactwo_Benedyktynow_w_Tyncu_0608.jpg/960px-20140309_Krakow_Opactwo_Benedyktynow_w_Tyncu_0608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 596,
+        "page": "https://commons.wikimedia.org/wiki/File:20140309_Krakow_Opactwo_Benedyktynow_w_Tyncu_0608.jpg",
+        "author": "Jakub Hałun",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  "49": {
+    "wikidata": "Q819729",
+    "photos": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Museum_Auschwitz.jpg/960px-Museum_Auschwitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 900,
+        "height": 495,
+        "page": "https://commons.wikimedia.org/wiki/File:Museum_Auschwitz.jpg",
+        "author": "Air-Quad UG",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

@@ -24,8 +24,14 @@ npm run dev      # http://localhost:5173/museum-hero/
 npm run build
 ```
 
-Museum list: `data/museums.csv` (source) → `src/data/museums.json` (used by the app, with coordinates).
+Museum list: `data/museums.csv` (source) → `src/data/museums.json` (used by the app: coordinates,
+`website`, `tickets`, `free` entry rules and `closed` notices — checked November 2026; free-entry rules change, so re-check yearly).
 To add or fix a museum, edit `src/data/museums.json`.
+
+Photos come from Wikimedia Commons and load live from Wikimedia's servers; only their links and
+credits are stored in `src/data/photos.json`. Regenerate with `node scripts/fetch-photos.mjs`
+(only fills missing museums; `--all` refetches everything). Pin a Wikidata item, specific files, or
+`mainOnly` for a museum in `scripts/photo-overrides.json`.
 
 ## Deployment
 

@@ -8,7 +8,11 @@
     "notes": "Several separately ticketed routes (State Rooms, Treasury & Armoury, etc.)",
     "polishName": "Zamek Królewski na Wawelu",
     "lat": 50.05441,
-    "lng": 19.93602
+    "lng": 19.93602,
+    "website": "https://wawel.krakow.pl/en",
+    "tickets": "https://bilety.wawel.krakow.pl/",
+    "free": "Monday — selected exhibitions, changing by season; limited free tickets at the ticket office only",
+    "closed": null
   },
   {
     "id": 2,
@@ -19,7 +23,11 @@
     "notes": "Included in the Wawel Cathedral ticket; closed Sundays",
     "polishName": "Muzeum Katedralne im. Jana Pawła II",
     "lat": 50.05466,
-    "lng": 19.9345
+    "lng": 19.9345,
+    "website": "https://www.katedra-wawelska.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 3,
@@ -30,7 +38,11 @@
     "notes": "All MNK permanent exhibitions are free on Tuesdays",
     "polishName": "MNK Gmach Główny",
     "lat": 50.06044,
-    "lng": 19.92361
+    "lng": 19.92361,
+    "website": "https://mnk.pl/en/oddzialy/the-main-building/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 4,
@@ -41,7 +53,11 @@
     "notes": "Upstairs in the Cloth Hall on the Main Square",
     "polishName": "MNK Sukiennice",
     "lat": 50.0617,
-    "lng": 19.93735
+    "lng": 19.93735,
+    "website": "https://mnk.pl/en/oddzialy/the-sukiennice/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 5,
@@ -52,7 +68,11 @@
     "notes": "Home of Leonardo's Lady with an Ermine",
     "polishName": "MNK Muzeum Książąt Czartoryskich",
     "lat": 50.0646,
-    "lng": 19.9408
+    "lng": 19.9408,
+    "website": "https://mnk.pl/en/oddzialy/czartoryski-museum/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — limited timed tickets from the ticket office on the day",
+    "closed": null
   },
   {
     "id": 6,
@@ -63,7 +83,11 @@
     "notes": "Antiquities & armoury, next to the Czartoryski Museum",
     "polishName": "MNK Arsenał",
     "lat": 50.06505,
-    "lng": 19.9414
+    "lng": 19.9414,
+    "website": "https://mnk.pl/en/oddzialy/the-arsenal/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 7,
@@ -74,7 +98,11 @@
     "notes": "Medieval and religious art",
     "polishName": "MNK Pałac Biskupa Erazma Ciołka",
     "lat": 50.0565,
-    "lng": 19.937
+    "lng": 19.937,
+    "website": "https://mnk.pl/en/oddzialy/the-ciolek/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 8,
@@ -85,7 +113,11 @@
     "notes": "Polish design & architecture galleries",
     "polishName": "MNK Kamienica Szołayskich",
     "lat": 50.06335,
-    "lng": 19.93596
+    "lng": 19.93596,
+    "website": "https://mnk.pl/en/oddzialy/the-szolayski/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 9,
@@ -96,7 +128,11 @@
     "notes": "The painter's family home",
     "polishName": "MNK Dom Jana Matejki",
     "lat": 50.06383,
-    "lng": 19.941
+    "lng": 19.941,
+    "website": "https://mnk.pl/en/oddzialy/the-matejko/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 10,
@@ -107,7 +143,11 @@
     "notes": "Artist's house with a garden café",
     "polishName": "MNK Dom Józefa Mehoffera",
     "lat": 50.0625,
-    "lng": 19.9256
+    "lng": 19.9256,
+    "website": "https://mnk.pl/en/oddzialy/the-mehoffer/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 11,
@@ -118,7 +158,11 @@
     "notes": "Shorter opening days than other branches – check before going",
     "polishName": "MNK Muzeum Stanisława Wyspiańskiego",
     "lat": 50.06145,
-    "lng": 19.92914
+    "lng": 19.92914,
+    "website": "https://mnk.pl/en/oddzialy/the-wyspianski/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 12,
@@ -129,7 +173,11 @@
     "notes": "Coins, old books, maps; Józef Czapski Pavilion in the garden",
     "polishName": "MNK Muzeum im. Emeryka Hutten-Czapskiego",
     "lat": 50.0587,
-    "lng": 19.9293
+    "lng": 19.9293,
+    "website": "https://mnk.pl/en/oddzialy/the-czapski/",
+    "tickets": "https://bilety.mnk.pl/?lang=en",
+    "free": "Tuesday — permanent exhibitions (temporary ones are paid)",
+    "closed": null
   },
   {
     "id": 13,
@@ -140,7 +188,11 @@
     "notes": "Main seat of the Museum of Kraków",
     "polishName": "Pałac Krzysztofory",
     "lat": 50.06289,
-    "lng": 19.93637
+    "lng": 19.93637,
+    "website": "https://muzeumkrakowa.pl/en/branches/krzysztofory-palace",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Tuesday",
+    "closed": null
   },
   {
     "id": 14,
@@ -151,7 +203,11 @@
     "notes": "Medieval city under the Main Square; timed entry",
     "polishName": "Rynek Podziemny",
     "lat": 50.062,
-    "lng": 19.93778
+    "lng": 19.93778,
+    "website": "https://muzeumkrakowa.pl/en/branches/rynek-underground",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Tuesday — limited tickets at the box office on the day (max 5 per person, no booking)",
+    "closed": null
   },
   {
     "id": 15,
@@ -162,7 +218,11 @@
     "notes": "About 110 steep, narrow steps",
     "polishName": "Wieża Ratuszowa",
     "lat": 50.06149,
-    "lng": 19.93641
+    "lng": 19.93641,
+    "website": "https://muzeumkrakowa.pl/en/branches/town-hall-tower",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Monday",
+    "closed": null
   },
   {
     "id": 16,
@@ -173,7 +233,11 @@
     "notes": "Seasonal (warmer months); one ticket covers both",
     "polishName": "Barbakan i Mury Obronne",
     "lat": 50.0656,
-    "lng": 19.9417
+    "lng": 19.9417,
+    "website": "https://muzeumkrakowa.pl/en/branches/barbican",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": null,
+    "closed": "Temporarily closed (per the museum website, Nov 2026)"
   },
   {
     "id": 17,
@@ -184,7 +248,11 @@
     "notes": "Historic burgher-house interiors",
     "polishName": "Kamienica Hipolitów",
     "lat": 50.06196,
-    "lng": 19.94011
+    "lng": 19.94011,
+    "website": "https://muzeumkrakowa.pl/en/branches/hipolit-house",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": null,
+    "closed": "Temporarily closed (per the museum website, Nov 2026)"
   },
   {
     "id": 18,
@@ -195,7 +263,11 @@
     "notes": "Kazimierz; oldest surviving synagogue in Poland",
     "polishName": "Stara Synagoga",
     "lat": 50.05137,
-    "lng": 19.94864
+    "lng": 19.94864,
+    "website": "https://muzeumkrakowa.pl/en/branches/old-synagogue",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Monday",
+    "closed": null
   },
   {
     "id": 19,
@@ -206,7 +278,11 @@
     "notes": "Book timed tickets well ahead",
     "polishName": "Fabryka Emalia Oskara Schindlera",
     "lat": 50.04746,
-    "lng": 19.96171
+    "lng": 19.96171,
+    "website": "https://muzeumkrakowa.pl/en/branches/oskar-schindlers-enamel-factory",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Monday — limited tickets at the box office on the day, no booking",
+    "closed": null
   },
   {
     "id": 20,
@@ -217,7 +293,11 @@
     "notes": "Former ghetto pharmacy; Wed–Sun",
     "polishName": "Apteka pod Orłem",
     "lat": 50.04624,
-    "lng": 19.95415
+    "lng": 19.95415,
+    "website": "https://muzeumkrakowa.pl/en/branches/eagle-pharmacy",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Wednesday",
+    "closed": null
   },
   {
     "id": 21,
@@ -228,7 +308,11 @@
     "notes": "Former Gestapo cells; Wed–Sun",
     "polishName": "Ulica Pomorska",
     "lat": 50.07069,
-    "lng": 19.92493
+    "lng": 19.92493,
+    "website": "https://muzeumkrakowa.pl/en/branches/pomorska-street",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Wednesday",
+    "closed": null
   },
   {
     "id": 22,
@@ -239,7 +323,11 @@
     "notes": "Wed–Sun",
     "polishName": "Muzeum Podgórza",
     "lat": 50.04255,
-    "lng": 19.96095
+    "lng": 19.96095,
+    "website": "https://muzeumkrakowa.pl/en/branches/podgorze-museum",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Thursday — permanent exhibition",
+    "closed": null
   },
   {
     "id": 23,
@@ -250,7 +338,11 @@
     "notes": "Cold War shelter in the basement; more shelters nearby (Podziemna Nowa Huta)",
     "polishName": "Muzeum Nowej Huty",
     "lat": 50.06996,
-    "lng": 20.04122
+    "lng": 20.04122,
+    "website": "https://muzeumkrakowa.pl/en/branches/nowa-huta-museum",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": null,
+    "closed": "Temporarily closed (per the museum website, Nov 2026)"
   },
   {
     "id": 24,
@@ -261,7 +353,11 @@
     "notes": "Manor from Wyspiański's 'The Wedding'; signs mostly in Polish",
     "polishName": "Rydlówka",
     "lat": 50.08784,
-    "lng": 19.87805
+    "lng": 19.87805,
+    "website": "https://muzeumkrakowa.pl/en/branches/rydlowka-1",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Tuesday",
+    "closed": null
   },
   {
     "id": 25,
@@ -272,7 +368,11 @@
     "notes": "In an old fort south of the centre; Wed–Sun",
     "polishName": "Muzeum i Centrum Ruchu Harcerskiego",
     "lat": 49.99792,
-    "lng": 19.91682
+    "lng": 19.91682,
+    "website": "https://www.muzeumkrakowa.pl/en/opening-hours-and-ticket-prices",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": "Sunday",
+    "closed": null
   },
   {
     "id": 26,
@@ -283,7 +383,11 @@
     "notes": "Kraków traditions and festivals",
     "polishName": "Centrum Interpretacji Niematerialnego Dziedzictwa Krakowa",
     "lat": 50.06329,
-    "lng": 19.94174
+    "lng": 19.94174,
+    "website": "https://muzeumkrakowa.pl/en/branches/intangible-heritage-interpretation-centre-of-krakow",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": null,
+    "closed": "Temporarily closed (per the museum website, Nov 2026)"
   },
   {
     "id": 27,
@@ -294,7 +398,11 @@
     "notes": "Open museum storehouse; Saturdays only, book ahead",
     "polishName": "Thesaurus Cracoviensis",
     "lat": 50.04452,
-    "lng": 19.82444
+    "lng": 19.82444,
+    "website": "https://www.muzeumkrakowa.pl/en/opening-hours-and-ticket-prices",
+    "tickets": "https://bilety.mhk.pl/?lang=en",
+    "free": null,
+    "closed": null
   },
   {
     "id": 28,
@@ -305,7 +413,11 @@
     "notes": "Kazimierz; open daily",
     "polishName": "Żydowskie Muzeum Galicja",
     "lat": 50.05086,
-    "lng": 19.94968
+    "lng": 19.94968,
+    "website": "https://galiciajewishmuseum.org/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 29,
@@ -316,7 +428,11 @@
     "notes": "Oldest university building, where Copernicus studied; closed Sundays",
     "polishName": "Muzeum Uniwersytetu Jagiellońskiego – Collegium Maius",
     "lat": 50.0614,
-    "lng": 19.9339
+    "lng": 19.9339,
+    "website": "https://maius.uj.edu.pl/",
+    "tickets": null,
+    "free": "Wednesday afternoon — individual visits (sources differ, check first)",
+    "closed": null
   },
   {
     "id": 30,
@@ -327,7 +443,11 @@
     "notes": "Five floors of old pharmacies",
     "polishName": "Muzeum Farmacji UJ CM",
     "lat": 50.06323,
-    "lng": 19.94033
+    "lng": 19.94033,
+    "website": "https://muzeumfarmacji.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 31,
@@ -338,7 +458,11 @@
     "notes": "Woolly rhino; weekdays only",
     "polishName": "Muzeum Przyrodnicze ISEZ PAN",
     "lat": 50.05455,
-    "lng": 19.9425
+    "lng": 19.9425,
+    "website": "https://www.isez.pan.krakow.pl/pl/muzeum-przyrodnicze.html",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 32,
@@ -349,7 +473,11 @@
     "notes": "Tiny & lovely, very short hours – check before going",
     "polishName": "Muzeum Geologiczne ING PAN",
     "lat": 50.05756,
-    "lng": 19.93668
+    "lng": 19.93668,
+    "website": "https://geomuzeumkrakow.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 33,
@@ -360,7 +488,11 @@
     "notes": "Free; weekdays only; entrance from ul. Czarnowiejska",
     "polishName": "Muzeum AGH",
     "lat": 50.06603,
-    "lng": 19.9222
+    "lng": 19.9222,
+    "website": "https://muzeauczelniane.pl/en/museum-of-the-agh-university-of-science-and-technology/",
+    "tickets": null,
+    "free": "Always free",
+    "closed": null
   },
   {
     "id": 34,
@@ -371,7 +503,11 @@
     "notes": "Partly open during a long renovation",
     "polishName": "Muzeum Archeologiczne w Krakowie",
     "lat": 50.0566,
-    "lng": 19.9375
+    "lng": 19.9375,
+    "website": "https://ma.krakow.pl/",
+    "tickets": null,
+    "free": "Tuesday — permanent exhibitions",
+    "closed": null
   },
   {
     "id": 35,
@@ -382,7 +518,11 @@
     "notes": "Old Kazimierz Town Hall",
     "polishName": "Muzeum Etnograficzne im. Seweryna Udzieli",
     "lat": 50.04866,
-    "lng": 19.94349
+    "lng": 19.94349,
+    "website": "https://etnomuzeum.eu/",
+    "tickets": null,
+    "free": "Tuesday — permanent exhibition",
+    "closed": null
   },
   {
     "id": 36,
@@ -393,7 +533,11 @@
     "notes": "Sacred art; John Paul II's former rooms",
     "polishName": "Muzeum Archidiecezjalne Kard. Karola Wojtyły",
     "lat": 50.0562,
-    "lng": 19.9371
+    "lng": 19.9371,
+    "website": "https://visitmalopolska.pl/en/obiekt/-/poi/muzeum-archidiecezjalne-kardynala-karola-wojtyly-w-krakowie",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 37,
@@ -404,7 +548,11 @@
     "notes": "Right next to Schindler's Factory",
     "polishName": "MOCAK Muzeum Sztuki Współczesnej",
     "lat": 50.0472,
-    "lng": 19.9606
+    "lng": 19.9606,
+    "website": "https://www.mocak.pl/",
+    "tickets": null,
+    "free": "Thursday — part of the MOCAK Collection (the free day was moved to Friday in July 2026, check first)",
+    "closed": null
   },
   {
     "id": 38,
@@ -415,7 +563,11 @@
     "notes": "Tadeusz Kantor; rooftop café with river view",
     "polishName": "Cricoteka – Ośrodek Dokumentacji Sztuki Tadeusza Kantora",
     "lat": 50.047,
-    "lng": 19.9487
+    "lng": 19.9487,
+    "website": "https://cricoteka.pl/",
+    "tickets": null,
+    "free": "Wednesday — permanent exhibition",
+    "closed": null
   },
   {
     "id": 39,
@@ -426,7 +578,11 @@
     "notes": "Riverside, facing Wawel",
     "polishName": "Muzeum Sztuki i Techniki Japońskiej Manggha",
     "lat": 50.05083,
-    "lng": 19.93165
+    "lng": 19.93165,
+    "website": "https://manggha.pl/",
+    "tickets": null,
+    "free": "Tuesday — all current exhibitions",
+    "closed": null
   },
   {
     "id": 40,
@@ -437,7 +593,11 @@
     "notes": "Old tram depot in Kazimierz",
     "polishName": "Muzeum Inżynierii i Techniki",
     "lat": 50.04951,
-    "lng": 19.94729
+    "lng": 19.94729,
+    "website": "https://www.mit.krakow.pl/",
+    "tickets": null,
+    "free": "Tuesday — permanent exhibition, limited places",
+    "closed": null
   },
   {
     "id": 41,
@@ -448,7 +608,11 @@
     "notes": "",
     "polishName": "Muzeum Fotografii w Krakowie – MuFo Rakowicka",
     "lat": 50.0715,
-    "lng": 19.9568
+    "lng": 19.9568,
+    "website": "https://mufo.krakow.pl/",
+    "tickets": null,
+    "free": "Tuesday — main exhibition",
+    "closed": null
   },
   {
     "id": 42,
@@ -459,7 +623,11 @@
     "notes": "Working studio, guided tours – book ahead",
     "polishName": "Muzeum Witrażu",
     "lat": 50.05901,
-    "lng": 19.9257
+    "lng": 19.9257,
+    "website": "https://muzeumwitrazu.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 43,
@@ -470,7 +638,11 @@
     "notes": "Huge; many aircraft outdoors",
     "polishName": "Muzeum Lotnictwa Polskiego",
     "lat": 50.07884,
-    "lng": 19.99166
+    "lng": 19.99166,
+    "website": "https://www.muzeumlotnictwa.pl/",
+    "tickets": null,
+    "free": "Tuesday",
+    "closed": null
   },
   {
     "id": 44,
@@ -481,7 +653,11 @@
     "notes": "Behind the main railway station",
     "polishName": "Muzeum Armii Krajowej",
     "lat": 50.07241,
-    "lng": 19.94893
+    "lng": 19.94893,
+    "website": "https://muzeum-ak.pl/",
+    "tickets": null,
+    "free": "Sunday",
+    "closed": null
   },
   {
     "id": 45,
@@ -492,7 +668,11 @@
     "notes": "Ticket includes climbing the mound – great views",
     "polishName": "Muzeum Kościuszkowskie – Kopiec Kościuszki",
     "lat": 50.05489,
-    "lng": 19.89271
+    "lng": 19.89271,
+    "website": "https://kopieckosciuszki.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 46,
@@ -503,7 +683,11 @@
     "notes": "Abbey on the Vistula; nice bike ride from the centre",
     "polishName": "Muzeum Opactwa Benedyktynów w Tyńcu",
     "lat": 50.0207,
-    "lng": 19.8204
+    "lng": 19.8204,
+    "website": "https://opactwotynieckie.pl/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 47,
@@ -514,7 +698,11 @@
     "notes": "Private; ticket includes unlimited play",
     "polishName": "Krakow Pinball Museum",
     "lat": 50.05274,
-    "lng": 19.93984
+    "lng": 19.93984,
+    "website": "https://krakpin.com/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 48,
@@ -525,7 +713,11 @@
     "notes": "Private; ticket includes unlimited play",
     "polishName": "Muzeum Gier Wideo – Krakow Arcade Museum",
     "lat": 50.0703,
-    "lng": 20.0012
+    "lng": 20.0012,
+    "website": "https://krakowarcademuseum.com/",
+    "tickets": null,
+    "free": null,
+    "closed": null
   },
   {
     "id": 49,
@@ -536,6 +728,10 @@
     "notes": "~1.5 h from Kraków; reserve entry in advance",
     "polishName": "Państwowe Muzeum Auschwitz-Birkenau",
     "lat": 50.02934,
-    "lng": 19.20558
+    "lng": 19.20558,
+    "website": "https://www.auschwitz.org/en/",
+    "tickets": "https://visit.auschwitz.org/",
+    "free": "Free without a guide, but you must book a free entry pass online in advance",
+    "closed": null
   }
 ]
