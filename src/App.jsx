@@ -4,6 +4,9 @@ import MapView from './components/MapView.jsx';
 import MuseumSheet from './components/MuseumSheet.jsx';
 import RoutePanel from './components/RoutePanel.jsx';
 import ListPanel from './components/ListPanel.jsx';
+import StampOverlay from './components/StampOverlay.jsx';
+import Legend from './components/Legend.jsx';
+import { groupColor } from './lib/groups.js';
 import { planRoute } from './lib/route.js';
 import {
   loadAchievements, saveAchievements, requestPersistentStorage, exportAchievements, readBackupFile,
@@ -34,6 +37,9 @@ export default function App() {
   const [userPos, setUserPos] = useState(null);
   const [focus, setFocus] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [legendOpen, setLegendOpen] = useState(false);
+  const [stamping, setStamping] = useState(null); // { id, date } while the stamp animation plays
+  const [popId, setPopId] = useState(null);
   const fileInput = useRef(null);
 
   useEffect(() => saveAchievements(achievements), [achievements]);
@@ -56,7 +62,20 @@ export default function App() {
     [panel, plan, toggleRoute],
   );
 
-  const achieve = (id) => setAchievements((a) => ({ ...a, [id]: new Date().toISOString() }));
+  const achieve = (id) => {
+    const date = new Date().toISOString();
+    setAchievements((a) => ({ ...a, [id]: date }));
+    setStamping({ id, date });
+  };
+  const finishStamping = useCallback(() => {
+    setStamping((s) => {
+      if (s) {
+        setPopId(s.id);
+        setTimeout(() => setPopId(null), 700);
+      }
+      return null;
+    });
+  }, []);
   const remove = (id) => {
     if (!window.confirm('Remove the stamp for this museum?')) return;
     setAchievements((a) => {
@@ -116,15 +135,17 @@ export default function App() {
         routePath={routePath}
         userPos={userPos}
         focus={focus}
+        popId={popId}
         onMarkerClick={onMarkerClick}
       />
 
       <header className="topbar">
-        <div className="brand">
+        <button className="brand" onClick={() => setLegendOpen((o) => !o)} aria-expanded={legendOpen}>
           <strong>Museum Hero</strong>
-          <span className="progress-label">{done} / {museums.length} stamps</span>
+          <span className="progress-label">{done} / {museums.length} stamps <span className={`caret ${legendOpen ? 'up' : ''}`}>▾</span></span>
           <div className="progress"><div style={{ width: `${(done / museums.length) * 100}%` }} /></div>
-        </div>
+          {legendOpen && <Legend museums={museums} achievements={achievements} />}
+        </button>
         <button className="icon-btn" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen}>⋯</button>
         {menuOpen && (
           <div className="menu" onClick={() => setMenuOpen(false)}>
@@ -149,6 +170,7 @@ export default function App() {
           museum={selected}
           achievedAt={achievements[selected.id]}
           inRoute={routeIds.includes(selected.id)}
+          justStamped={stamping?.id === selected.id}
           onAchieve={() => achieve(selected.id)}
           onRemove={() => remove(selected.id)}
           onToggleRoute={() => toggleRoute(selected.id)}
@@ -181,6 +203,15 @@ export default function App() {
           achievements={achievements}
           onPick={(m) => { setSelectedId(m.id); setPanel('museum'); setFocus({ lat: m.lat, lng: m.lng, zoom: 16 }); }}
           onClose={() => setPanel(null)}
+        />
+      )}
+
+      {stamping && (
+        <StampOverlay
+          museum={byId.get(stamping.id)}
+          date={stamping.date}
+          color={groupColor(byId.get(stamping.id).group)}
+          onDone={finishStamping}
         />
       )}
     </div>

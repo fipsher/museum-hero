@@ -1,21 +1,22 @@
 import { useEffect, useMemo } from 'react';
 import { MapContainer, TileLayer, Marker, CircleMarker, Polyline, useMap } from 'react-leaflet';
 import L from 'leaflet';
+import { groupColor } from '../lib/groups.js';
 
 const KRAKOW = [50.0614, 19.9366];
 const iconCache = new Map();
 
-function pinIcon(id, { achieved, selected, inRoute, mustSee }) {
-  const key = `${id}|${achieved}|${selected}|${inRoute}|${mustSee}`;
+function pinIcon(id, { achieved, selected, inRoute, mustSee, color, pop }) {
+  const key = `${id}|${achieved}|${selected}|${inRoute}|${mustSee}|${pop}`;
   if (!iconCache.has(key)) {
-    const cls = ['pin', achieved && 'achieved', selected && 'selected', inRoute && 'in-route', mustSee && 'must-see']
+    const cls = ['pin', achieved && 'achieved', selected && 'selected', inRoute && 'in-route', mustSee && 'must-see', pop && 'pop']
       .filter(Boolean)
       .join(' ');
     iconCache.set(
       key,
       L.divIcon({
         className: 'pin-wrap',
-        html: `<div class="${cls}">${id}</div>`,
+        html: `<div class="${cls}" style="--c:${color}">${id}</div>`,
         iconSize: [32, 32],
         iconAnchor: [16, 16],
       }),
@@ -34,7 +35,7 @@ function FocusController({ focus }) {
   return null;
 }
 
-export default function MapView({ museums, achievements, selectedId, routeIds, routePath, userPos, focus, onMarkerClick }) {
+export default function MapView({ museums, achievements, selectedId, routeIds, routePath, userPos, focus, popId, onMarkerClick }) {
   const routeSet = useMemo(() => new Set(routeIds), [routeIds]);
   return (
     <MapContainer center={KRAKOW} zoom={14} className="map" zoomControl={false}>
@@ -55,6 +56,8 @@ export default function MapView({ museums, achievements, selectedId, routeIds, r
             selected: m.id === selectedId,
             inRoute: routeSet.has(m.id),
             mustSee: m.mustSee,
+            color: groupColor(m.group),
+            pop: m.id === popId,
           })}
           zIndexOffset={m.id === selectedId ? 1000 : 0}
           eventHandlers={{ click: () => onMarkerClick(m.id) }}

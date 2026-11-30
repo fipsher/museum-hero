@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { groupColor } from '../lib/groups.js';
 
 export default function ListPanel({ museums, achievements, onPick, onClose }) {
   const [query, setQuery] = useState('');
@@ -24,7 +25,7 @@ export default function ListPanel({ museums, achievements, onPick, onClose }) {
         {items.map((m) => (
           <li key={m.id}>
             <button onClick={() => onPick(m)}>
-              <span className={`badge ${achievements[m.id] ? 'achieved' : ''}`}>{m.id}</span>
+              <span className={`badge ${achievements[m.id] ? 'achieved' : ''}`} style={{ '--c': groupColor(m.group) }}>{m.id}</span>
               <span className="grow">
                 {m.name} {m.mustSee && <span className="star">★</span>}
                 <small className="muted">{m.group}</small>
