@@ -1,0 +1,10 @@
+{
+  "name": "Museum Hero · Kraków",
+  "short_name": "Museum Hero",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b3261e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
