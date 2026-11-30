@@ -6,12 +6,12 @@ import PhotoStrip from './PhotoStrip.jsx';
 const formatDate = (iso) =>
   new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 
-export default function MuseumSheet({ museum, photos, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
+export default function MuseumSheet({ museum, photos, photoCategory, photoExclude, achievedAt, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
   const color = groupColor(museum.group);
   return (
     <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
       <button className="sheet-close" onClick={onClose} aria-label="Close">×</button>
-      <PhotoStrip key={museum.id} photos={photos} name={museum.name} />
+      <PhotoStrip key={museum.id} photos={photos} category={photoCategory} exclude={photoExclude} name={museum.name} />
 
       <div className="sheet-top">
         {achievedAt && <Stamp museum={museum} date={achievedAt} color={color} size={96} className={`sheet-stamp ${justStamped ? 'late' : ''}`} />}
