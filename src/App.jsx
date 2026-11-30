@@ -14,6 +14,9 @@ import {
   requestPersistentStorage, exportBackup, readBackupFile,
 } from './lib/store.js';
 import { readSyncLink, hasSyncInUrl, clearSyncFromUrl } from './lib/sync.js';
+import { readProgressLink, hasFriendInUrl, compareStates } from './lib/compare.js';
+import FriendsPanel from './components/FriendsPanel.jsx';
+import ComparePanel from './components/ComparePanel.jsx';
 import { useInstall, isIOS, isStandalone } from './lib/install.js';
 import SyncPanel from './components/SyncPanel.jsx';
 import ImportPreview from './components/ImportPreview.jsx';
@@ -42,6 +45,8 @@ export default function App() {
   const [selectedId, setSelectedId] = useState(null);
   const [panel, setPanel] = useState(null); // null | 'museum' | 'route' | 'list' | 'sync' | 'install'
   const [pendingImport, setPendingImport] = useState(null); // { result, summary, changed }
+  const [friend, setFriend] = useState(null); // friend's progress while comparing — memory only, never saved
+  const [compareView, setCompareView] = useState('lists');
   const install = useInstall();
   const [showWelcome, setShowWelcome] = useState(() => isStandalone() && isIOS() && !welcomeDone() && !hasAnyData(loadData()));
   const [routeIds, setRouteIds] = useState([]);
@@ -73,9 +78,25 @@ export default function App() {
     }
   }, []);
 
-  // Opening a sync link (#sync=…) previews a merge.
+  const startCompare = useCallback(async (text) => {
+    try {
+      setFriend(await readProgressLink(text));
+      setCompareView('lists');
+      setPanel('compare');
+    } catch {
+      window.alert('That doesn’t look like a valid Museum Hero progress link.');
+    }
+  }, []);
+
+  // Opening a sync link (#sync=…) previews a merge; a friend link (#friend=…) opens the comparison.
   useEffect(() => {
     const check = () => {
+      if (hasFriendInUrl()) {
+        const hash = location.hash;
+        clearSyncFromUrl();
+        startCompare(hash);
+        return;
+      }
       if (!hasSyncInUrl()) return;
       const hash = location.hash;
       clearSyncFromUrl();
@@ -84,7 +105,7 @@ export default function App() {
     check();
     window.addEventListener('hashchange', check);
     return () => window.removeEventListener('hashchange', check);
-  }, [startImport]);
+  }, [startImport, startCompare]);
 
   const confirmImport = () => {
     // Re-merge against the latest data in case it changed while the dialog was open.
@@ -182,6 +203,7 @@ export default function App() {
       <MapView
         museums={museums}
         achievements={achievements}
+        compareStates={friend && panel === 'compare' && compareView === 'map' ? compareStates(museums, achievements, friend) : null}
         selectedId={panel === 'museum' ? selectedId : null}
         routeIds={panel === 'route' || plan ? routeIds : []}
         routePath={routePath}
@@ -201,6 +223,7 @@ export default function App() {
         <button className="icon-btn" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen}>⋯</button>
         {menuOpen && (
           <div className="menu" onClick={() => setMenuOpen(false)}>
+            <button onClick={() => setPanel('friends')}>Compare with a friend</button>
             <button onClick={() => setPanel('sync')}>Sync devices</button>
             {!install.installed && <button onClick={openInstall}>Install app</button>}
             <button onClick={() => exportBackup(data)}>Save backup file</button>
@@ -233,7 +256,8 @@ export default function App() {
           onAchieve={() => achieve(selected.id)}
           onRemove={() => remove(selected.id)}
           onToggleRoute={() => toggleRoute(selected.id)}
-          onClose={() => setPanel(null)}
+          friendInfo={friend && { name: friend.name, at: friend.stamps[selected.id], rating: friend.ratings[selected.id] }}
+          onClose={() => setPanel(friend ? 'compare' : null)}
         />
       )}
 
@@ -262,6 +286,29 @@ export default function App() {
           achievements={achievements}
           onPick={(m) => { setSelectedId(m.id); setPanel('museum'); setFocus({ lat: m.lat, lng: m.lng, zoom: 16 }); }}
           onClose={() => setPanel(null)}
+        />
+      )}
+
+      {panel === 'friends' && (
+        <FriendsPanel
+          data={data}
+          stampCount={Object.keys(achievements).length}
+          onPaste={startCompare}
+          onClose={() => setPanel(null)}
+        />
+      )}
+
+      {panel === 'compare' && friend && (
+        <ComparePanel
+          museums={museums}
+          achievements={achievements}
+          myRatings={Object.fromEntries(Object.entries(data.notes).filter(([, n]) => n.rating).map(([id, n]) => [id, n.rating]))}
+          friend={friend}
+          view={compareView}
+          onView={setCompareView}
+          onPick={(m) => { setSelectedId(m.id); setPanel('museum'); setFocus({ lat: m.lat, lng: m.lng, zoom: 16 }); }}
+          onCatchUp={(ids) => { setFriend(null); setPlan(null); setRouteIds(ids); setPanel('route'); }}
+          onClose={() => { setFriend(null); setPanel(null); }}
         />
       )}
 

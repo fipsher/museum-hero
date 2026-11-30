@@ -23,6 +23,11 @@ On iPhone, links and QR scans open in the default browser (Safari, Chrome, …),
 app has its own storage — paste the link inside the app instead. Each browser also keeps its own separate data.
 Backup files (⋯ → Save backup file / Restore) still work and are merged the same way.
 
+**⋯ → Compare with a friend** creates a read-only progress link (`#friend=…`: display name, stamped museums with
+dates, star ratings — never notes). Opening a friend's link shows "You vs …" (scores, per-group bars, only-you /
+only-them / both lists, a half-filled-marker map, "plan a route to catch up"). The friend's data is kept in memory
+only and is gone when the comparison is closed.
+
 > iPhone browsers can clear site data for sites you haven't opened in a while. Adding the site to the Home Screen
 > (Share → Add to Home Screen) makes the data much more durable; a backup file is the safe option.
 
