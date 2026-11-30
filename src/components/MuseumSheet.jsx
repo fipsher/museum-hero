@@ -12,7 +12,7 @@ export default function MuseumSheet({ museum, photos, photoCategory, photoExclud
   return (
     <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
       <button className="sheet-close" onClick={onClose} aria-label="Close">×</button>
-      <PhotoStrip key={museum.id} photos={photos} category={photoCategory} exclude={photoExclude} name={museum.name} />
+      <PhotoStrip key={`photos-${museum.id}`} photos={photos} category={photoCategory} exclude={photoExclude} name={museum.name} />
 
       <div className="sheet-top">
         {achievedAt && <Stamp museum={museum} date={achievedAt} color={color} size={96} className={`sheet-stamp ${justStamped ? 'late' : ''}`} />}
@@ -64,7 +64,7 @@ export default function MuseumSheet({ museum, photos, photoCategory, photoExclud
         <button className="btn" onClick={onToggleRoute}>{inRoute ? 'Remove from route' : 'Add to route'}</button>
       </div>
 
-      <NotesEditor key={museum.id} note={note} onSave={onSaveNote} />
+      <NotesEditor key={`notes-${museum.id}`} note={note} onSave={onSaveNote} />
 
       <div className="links">
         {museum.tickets && (
