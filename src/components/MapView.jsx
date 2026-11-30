@@ -6,17 +6,27 @@ import { groupColor } from '../lib/groups.js';
 const KRAKOW = [50.0614, 19.9366];
 const iconCache = new Map();
 
-function pinIcon(id, { achieved, selected, inRoute, mustSee, color, pop }) {
-  const key = `${id}|${achieved}|${selected}|${inRoute}|${mustSee}|${pop}`;
+// Compare mode: left half = you, right half = friend, full = both.
+const HALF = {
+  me: '<path d="M16 3 A13 13 0 0 0 16 29 Z" fill="currentColor"/>',
+  friend: '<path d="M16 3 A13 13 0 0 1 16 29 Z" fill="currentColor"/>',
+  both: '<circle cx="16" cy="16" r="13" fill="currentColor"/>',
+  none: '',
+};
+
+function pinIcon(id, { achieved, selected, inRoute, mustSee, color, pop, cmp }) {
+  const key = `${id}|${achieved}|${selected}|${inRoute}|${mustSee}|${pop}|${cmp}`;
   if (!iconCache.has(key)) {
-    const cls = ['pin', achieved && 'achieved', selected && 'selected', inRoute && 'in-route', mustSee && 'must-see', pop && 'pop']
+    const cls = ['pin', !cmp && achieved && 'achieved', selected && 'selected', inRoute && 'in-route', mustSee && 'must-see', pop && 'pop', cmp && `cmp cmp-${cmp}`]
       .filter(Boolean)
       .join(' ');
     iconCache.set(
       key,
       L.divIcon({
         className: 'pin-wrap',
-        html: `<div class="${cls}" style="--c:${color}">${id}</div>`,
+        html: cmp
+          ? `<div class="${cls}" style="--c:${color}"><svg viewBox="0 0 32 32" aria-hidden="true">${HALF[cmp]}</svg><span>${id}</span></div>`
+          : `<div class="${cls}" style="--c:${color}">${id}</div>`,
         iconSize: [32, 32],
         iconAnchor: [16, 16],
       }),
@@ -35,7 +45,7 @@ function FocusController({ focus }) {
   return null;
 }
 
-export default function MapView({ museums, achievements, selectedId, routeIds, routePath, userPos, focus, popId, onMarkerClick }) {
+export default function MapView({ museums, achievements, compareStates, selectedId, routeIds, routePath, userPos, focus, popId, onMarkerClick }) {
   const routeSet = useMemo(() => new Set(routeIds), [routeIds]);
   return (
     <MapContainer center={KRAKOW} zoom={14} className="map" zoomControl={false}>
@@ -59,6 +69,7 @@ export default function MapView({ museums, achievements, selectedId, routeIds, r
             mustSee: m.mustSee,
             color: groupColor(m.group),
             pop: m.id === popId,
+            cmp: compareStates?.[m.id],
           })}
           zIndexOffset={m.id === selectedId ? 1000 : 0}
           eventHandlers={{ click: () => onMarkerClick(m.id) }}

@@ -35,21 +35,34 @@ async function pipe(bytes, stream) {
   return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
 }
 
+// Shared helpers for any "#key=<packed JSON>" link (sync links, friend progress links).
+export async function packJson(obj) {
+  const json = new TextEncoder().encode(JSON.stringify(obj));
+  return toB64url(await pipe(json, new CompressionStream('deflate-raw')));
+}
+export async function unpackJson(payload) {
+  const json = await pipe(fromB64url(payload), new DecompressionStream('deflate-raw'));
+  return JSON.parse(new TextDecoder().decode(json));
+}
+export const appBaseUrl = () => `${location.origin}${import.meta.env.BASE_URL}`;
+
+/** Finds `key=` in a full link / fragment / raw text and returns the payload after it. */
+export function payloadAfter(text, key) {
+  const s = String(text).trim();
+  const i = s.indexOf(`${key}=`);
+  return (i >= 0 ? s.slice(i + key.length + 1) : s).split(/[&\s]/)[0];
+}
+
 export async function makeSyncLink(data) {
-  const json = new TextEncoder().encode(JSON.stringify(compact(data)));
-  const packed = await pipe(json, new CompressionStream('deflate-raw'));
-  const base = `${location.origin}${import.meta.env.BASE_URL}`;
-  return `${base}#${PREFIX}${toB64url(packed)}`;
+  return `${appBaseUrl()}#${PREFIX}${await packJson(compact(data))}`;
 }
 
 /** Extracts and decodes sync data from a full link, a fragment, or the raw payload. Throws if invalid. */
 export async function readSyncLink(text) {
-  const s = String(text).trim();
-  const i = s.indexOf(PREFIX);
-  const payload = (i >= 0 ? s.slice(i + PREFIX.length) : s).split(/[&\s]/)[0];
+  if (String(text).includes('friend=')) throw new Error('This is a friend progress link, not a sync link');
+  const payload = payloadAfter(text, 'sync');
   if (!payload) throw new Error('No sync data found');
-  const json = await pipe(fromB64url(payload), new DecompressionStream('deflate-raw'));
-  return expand(JSON.parse(new TextDecoder().decode(json)));
+  return expand(await unpackJson(payload));
 }
 
 export const hasSyncInUrl = () => location.hash.includes(PREFIX);

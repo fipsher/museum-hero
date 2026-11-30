@@ -317,3 +317,36 @@ p { margin: 0; }
 .toast > span { flex: 1; min-width: 0; }
 .toast small { color: var(--muted); }
 @media (min-width: 720px) { .toasts { left: auto; right: 84px; width: 380px; } }
+
+/* Compare */
+.field { display: grid; gap: 4px; }
+.center { text-align: center; }
+.sheet.compare.compact { max-height: none; }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
+.metrics div { background: var(--border); border-radius: 10px; padding: 8px 4px; display: grid; }
+.metrics small { color: var(--muted); font-size: .75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.metrics strong { font-size: 1.5rem; }
+.cmp-groups { display: grid; gap: 8px; }
+.cmp-group-head { display: flex; justify-content: space-between; font-size: .85rem; margin-bottom: 3px; }
+.cmp-bar { height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; margin-top: 2px; }
+.cmp-bar i { display: block; height: 100%; background: var(--c); }
+.cmp-bar.them i { opacity: .45; }
+.cmp-section { border-top: 1px solid var(--border); padding-top: 6px; }
+.cmp-head { width: 100%; display: flex; justify-content: space-between; border: none; background: none; padding: 6px 0; font-weight: 600; }
+.cmp-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.cmp-list button { width: 100%; display: flex; gap: 10px; align-items: center; text-align: left; border: none; background: none; padding: 6px 0; }
+.cmp-list .grow { flex: 1; min-width: 0; }
+.badge.small { width: 28px; height: 28px; font-size: .75rem; border-width: 2.5px; }
+.mini-stars { color: #e0a800; font-size: .75rem; letter-spacing: -1px; }
+.mini-stars.friend { color: var(--route); }
+.cmp-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: .85rem; color: var(--muted); }
+.cmp-legend span { display: flex; align-items: center; gap: 6px; }
+.half { width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid var(--muted); background: var(--surface); display: inline-block; }
+.half.both { background: var(--muted); }
+.half.me { background: linear-gradient(90deg, var(--muted) 50%, var(--surface) 50%); }
+.half.friend { background: linear-gradient(90deg, var(--surface) 50%, var(--muted) 50%); }
+.pin.cmp { background: #fff; color: var(--c); }
+.pin.cmp svg { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--c); border-radius: 50%; }
+.pin.cmp span { position: relative; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff; color: #1d1b19; }
+.pin.cmp-both span { color: #fff; text-shadow: none; }
+.pin.cmp-none span { color: var(--c); }

@@ -7,7 +7,7 @@ import NotesEditor from './NotesEditor.jsx';
 const formatDate = (iso) =>
   new Date(iso).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 
-export default function MuseumSheet({ museum, photos, photoCategory, photoExclude, achievedAt, note, onSaveNote, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
+export default function MuseumSheet({ museum, photos, photoCategory, photoExclude, achievedAt, note, onSaveNote, friendInfo, inRoute, justStamped, onAchieve, onRemove, onToggleRoute, onClose }) {
   const color = groupColor(museum.group);
   return (
     <section className={`sheet museum ${justStamped ? 'thud' : ''}`} aria-label={museum.name} style={{ '--c': color }}>
@@ -30,6 +30,15 @@ export default function MuseumSheet({ museum, photos, photoCategory, photoExclud
         </div>
       </div>
 
+      {friendInfo && (
+        <p className="callout small">
+          <strong>{friendInfo.name}:</strong>{' '}
+          {friendInfo.at
+            ? `stamped ${new Date(friendInfo.at).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}`
+            : 'not visited yet'}
+          {friendInfo.rating ? ` · ${'★'.repeat(friendInfo.rating)}` : ''}
+        </p>
+      )}
       {museum.closed && <p className="callout warn">⚠︎ {museum.closed}</p>}
       {museum.free && (
         <p className="callout free">

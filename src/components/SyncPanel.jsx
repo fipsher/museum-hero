@@ -1,17 +1,6 @@
 import { useEffect, useState } from 'react';
-import qrcode from 'qrcode-generator';
 import { makeSyncLink } from '../lib/sync.js';
-
-function qrSvg(text) {
-  try {
-    const qr = qrcode(0, 'L');
-    qr.addData(text, 'Byte');
-    qr.make();
-    return qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
-  } catch {
-    return null; // too much data for one QR code
-  }
-}
+import { qrSvg } from '../lib/qr.js';
 
 export default function SyncPanel({ data, onPaste, onSaveBackup, onRestoreBackup, onClose }) {
   const [link, setLink] = useState(null);
