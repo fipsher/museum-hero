@@ -17,7 +17,7 @@ export default function ImportPreview({ summary, changed, showInstalledHint, onC
         {changed && <p className="muted small">Newer changes on this device are kept.</p>}
         {showInstalledHint && (
           <p className="callout small">
-            Have Museum Hero installed on your Home Screen? This page is Safari, not the app. To import into the app,
+            Have Museum Hero installed on your Home Screen? This opened in your browser, not the app, and they keep separate data. To import into the app,
             copy the link and paste it in the app under ⋯ → Sync devices.
           </p>
         )}

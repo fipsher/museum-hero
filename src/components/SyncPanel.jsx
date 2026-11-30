@@ -71,7 +71,7 @@ export default function SyncPanel({ data, onPaste, onSaveBackup, onRestoreBackup
 
       <h3>Receive on this device</h3>
       <p className="muted small">
-        Using the installed app on iPhone? Links open in Safari, so paste the link here instead.
+        Using the installed app on iPhone? Links and QR scans open in your default browser, not the app, so paste the link here instead.
       </p>
       <textarea
         className="search"
