@@ -56,6 +56,7 @@ export default function PhotoStrip({ photos = [], category, exclude = [], name }
             alt={`${name}, photo ${i + 1}`}
             loading={i === 0 ? 'eager' : 'lazy'}
             decoding="async"
+            crossOrigin="anonymous"
           />
           <figcaption>
             <a href={p.page} target="_blank" rel="noopener noreferrer">

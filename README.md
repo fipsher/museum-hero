@@ -8,10 +8,19 @@ A small web app that goes with the printed Kraków museum stamp booklet.
 - **Route**: pick museums, choose walk / transit / bike / car, get the shortest order (from your current location if allowed) and open it in Google Maps. Long routes are split into parts because Google Maps links only allow a few stops on phones.
 - **List**: search and filter museums.
 
-## Data & privacy
+- **My notes**: free text + 1–5 stars on any museum, saved automatically.
+- **Installable app** (PWA): works offline (app, data, viewed map areas and photos are cached), install banner,
+  "new version" prompt. iPhone: Share → Add to Home Screen.
 
-Progress is stored only in the browser (`localStorage`) on the device you use — no accounts, no server.
-Different browsers/devices keep separate progress. Use **⋯ → Save backup file / Restore from backup** to move it.
+## Data, privacy & sync
+
+Stamps and notes are stored only in the browser (`localStorage`, key `museumHero.data.v2`) — no accounts, no server.
+Every change has a timestamp, so data from two devices merges per museum (newest change wins; removals included).
+
+**⋯ → Sync devices** creates a sync link (data compressed into the part after `#`, which is never sent to any server)
+and shows it as a QR code. Open it on the other device and confirm the merge, or paste it in the Sync panel.
+On iPhone, links and QR scans open in Safari, not the installed app — paste the link inside the app instead.
+Backup files (⋯ → Save backup file / Restore) still work and are merged the same way.
 
 > Safari can clear site data for sites you haven't opened in a while. Adding the site to the Home Screen
 > (Share → Add to Home Screen) makes the data much more durable; a backup file is the safe option.
@@ -34,6 +43,8 @@ credits are stored in `src/data/photos.json`. Regenerate with `node scripts/fetc
 After the hand-picked photos, the app loads more live from the museum's Commons category as you swipe
 (disabled with `"more": false` in the overrides; specific files blocked with `"exclude"`). Pin a Wikidata item, specific files, or
 `mainOnly` for a museum in `scripts/photo-overrides.json`.
+
+App icons are generated from `public/icon.svg` with `npx pwa-assets-generator` (config: `pwa-assets.config.js`).
 
 ## Deployment
 

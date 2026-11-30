@@ -43,6 +43,7 @@ export default function MapView({ museums, achievements, selectedId, routeIds, r
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         maxZoom={19}
+        crossOrigin="anonymous"
       />
       {routePath?.length > 1 && (
         <Polyline positions={routePath} pathOptions={{ className: 'route-line', weight: 4, dashArray: '8 8' }} />
