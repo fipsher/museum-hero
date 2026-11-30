@@ -109,6 +109,10 @@ export function placeQuery(m) {
   return `${m.polishName}, ${m.address}${city}`;
 }
 
+export function googlePhotosUrl(m) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeQuery(m))}`;
+}
+
 export function navigateUrl(m) {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(placeQuery(m))}`;
 }
