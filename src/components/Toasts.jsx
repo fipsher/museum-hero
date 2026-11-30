@@ -42,8 +42,8 @@ export function WelcomeCard({ onPaste, onDismiss }) {
   return (
     <div className="toast welcome" role="dialog" aria-label="Welcome">
       <span>
-        <strong>Already collected stamps in Safari?</strong><br />
-        <small>In Safari, open this site → ⋯ → Sync devices → Copy link, then paste it here.</small>
+        <strong>Already collected stamps in your browser?</strong><br />
+        <small>In that browser, open this site → ⋯ → Sync devices → Copy link, then paste it here.</small>
       </span>
       <button className="btn small primary" onClick={onPaste}>Paste link</button>
       <button className="btn small" onClick={onDismiss}>Start fresh</button>

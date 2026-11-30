@@ -11,6 +11,17 @@ export const isStandalone = () =>
 export const isIOS = () =>
   /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
+/** Which browser this is on iPhone/iPad (all use WebKit, but menus differ). */
+export function iosBrowser() {
+  const ua = navigator.userAgent;
+  if (/CriOS/.test(ua)) return 'chrome';
+  if (/FxiOS/.test(ua)) return 'firefox';
+  if (/EdgiOS/.test(ua)) return 'edge';
+  if (/OPiOS|OPT\//.test(ua)) return 'opera';
+  if (/Safari/.test(ua) && !/(GSA|YaBrowser|DuckDuckGo|Brave)/.test(ua)) return 'safari';
+  return 'other';
+}
+
 let visitCounted = false;
 
 /** Install state: Chrome/Android/desktop get a real prompt; iOS gets instructions. */

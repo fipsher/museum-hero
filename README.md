@@ -19,10 +19,11 @@ Every change has a timestamp, so data from two devices merges per museum (newest
 
 **⋯ → Sync devices** creates a sync link (data compressed into the part after `#`, which is never sent to any server)
 and shows it as a QR code. Open it on the other device and confirm the merge, or paste it in the Sync panel.
-On iPhone, links and QR scans open in Safari, not the installed app — paste the link inside the app instead.
+On iPhone, links and QR scans open in the default browser (Safari, Chrome, …), not the installed app, and the installed
+app has its own storage — paste the link inside the app instead. Each browser also keeps its own separate data.
 Backup files (⋯ → Save backup file / Restore) still work and are merged the same way.
 
-> Safari can clear site data for sites you haven't opened in a while. Adding the site to the Home Screen
+> iPhone browsers can clear site data for sites you haven't opened in a while. Adding the site to the Home Screen
 > (Share → Add to Home Screen) makes the data much more durable; a backup file is the safe option.
 
 ## Development
